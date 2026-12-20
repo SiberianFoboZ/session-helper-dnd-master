@@ -4,6 +4,8 @@
 
 ## Запуск
 
+**Первый запуск с нуля** — [Windows и PowerShell](docs/first-start.md#windows) · [Linux и Bash](docs/first-start.md#linux). Инструкция включает установку Docker и Git, запуск без Ollama для экономии ресурсов, проверку журнала и решение частых проблем.
+
 ### Локально без авторизации
 
 При работающем Docker с Compose 2.17+ и BuildKit выполните в корне проекта
