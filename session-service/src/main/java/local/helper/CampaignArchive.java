@@ -37,6 +37,7 @@ class CampaignArchive {
         var names=db.queryForList("SELECT name FROM campaign WHERE id=?",String.class,campaign);
         if(names.isEmpty()) throw new ResponseStatusException(NOT_FOUND,"Кампания не найдена");
         ObjectNode bundle=json.createObjectNode().put("format","session-helper/1").put("name",names.getFirst());
+        bundle.set("heroes",json.valueToTree(rows("SELECT jsonb_array_elements(heroes) FROM campaign WHERE id=?",campaign)));
         bundle.set("objects",json.valueToTree(rows("SELECT to_jsonb(w)-'campaign_id' FROM world_revision w WHERE campaign_id=?",campaign)));
         bundle.set("quests",json.valueToTree(rows("SELECT to_jsonb(q)-'campaign_id' FROM quest_revision q WHERE campaign_id=?",campaign)));
         bundle.set("templates",json.valueToTree(rows("SELECT to_jsonb(t)-'campaign_id' FROM plan_template t WHERE campaign_id=?",campaign)));
@@ -105,6 +106,10 @@ class CampaignArchive {
             UUID campaign=UUID.randomUUID();
             String name=text(bundle,"name",120);
             db.update("INSERT INTO campaign(id,name) VALUES(?,?)",campaign,name);
+            if (bundle.has("heroes")) {
+                PartyApi.validateHeroes(bundle.get("heroes"));
+                db.update("UPDATE campaign SET heroes=?::jsonb WHERE id=?",bundle.get("heroes").toString(),campaign);
+            }
             for(var image:array(bundle,"images"))
                 Media.put(db,campaign,uuid(image,"id"),Base64.getDecoder().decode(image.path("content").asText()));
             Set<UUID> known=new HashSet<>();

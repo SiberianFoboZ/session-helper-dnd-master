@@ -6,6 +6,9 @@ import BookImport from './BookImport.vue'
 const pdf=ref<InstanceType<typeof BookImport>>()
 import Transfer from './Transfer.vue'
 import Quests from './Quests.vue'
+import PartyPanel from './PartyPanel.vue'
+const party=ref<InstanceType<typeof PartyPanel>>()
+import { Users } from 'lucide-vue-next'
 const quests=ref<InstanceType<typeof Quests>>()
 import World from './World.vue'
 import {worldKey,type Template} from './world'
@@ -158,10 +161,14 @@ async function create() {
       <Transfer v-if="!selected&&!history&&!loading" :campaign="current" @imported="imported"/>
       <button v-if="current&&(!history||selected)" class="secondary world-button" @click="world?.open()"><Compass/>Мир кампании</button>
       <button v-if="current&&(!history||selected)" class="secondary" @click="quests?.open()"><ScrollText/>Сюжетные линии</button>
+      <button v-if="current&&!history" class="secondary" @click="party?.open()"><Users/>Персонажи</button>
     </div>
+    <PartyPanel v-if="current&&!history" ref="party" :key="campaign+selected" :campaign="campaign"
+      :session="selected && active?.id===selected ? selected : undefined"/>
     <p v-if="loading">Открываем журнал…</p>
     <div v-else-if="error && !dialog?.open" class="alert">{{error}} <button @click="init">Повторить</button></div>
-    <Workspace v-else-if="selected" :key="selected" :id="selected" @changed="reload" @finished="history=true"/>
+    <Workspace v-else-if="selected" :key="selected" :id="selected" @changed="reload" @finished="history=true"
+      :can-start-battle="!!party?.canStart" @battle="party?.launch($event)"/>
     <Timeline v-else-if="history" :games="games" :campaigns="campaigns" @open="openHistory"/>
     <template v-else>
       <section class="hero">

@@ -9,10 +9,19 @@ class Game {
     record Item(UUID id, String text) {}
     record Marker(Double x,Double y,String label,String note,UUID objectId) {}
     record Picture(UUID imageId,String title,List<Marker> markers) {}
+    record Enemy(String name,Integer count,Integer ac,Integer hp,Integer bonus,String source) {
+        void validate() {
+            required(name,110);
+            optional(source,600);
+            if(count==null || count<1 || count>50 || ac==null || ac<0 || ac>99 ||
+               hp==null || hp<1 || hp>9999 || bonus==null || bonus< -30 || bonus>99)
+                throw invalid("Проверьте параметры противников");
+        }
+    }
     record Page(UUID id, String title, String text, List<Item> items,List<UUID> links,List<UUID> pins,
-                String secret,List<Picture> pictures) {
+                String secret,List<Picture> pictures,List<Enemy> enemies) {
         Page(UUID id,String title,String text,List<Item> items,List<UUID> links,List<UUID> pins) {
-            this(id,title,text,items,links,pins,"",List.of());
+            this(id,title,text,items,links,pins,"",List.of(),List.of());
         }
         Page(UUID id,String title,String text,List<Item> items) {
             this(id,title,text,items,List.of(),List.of());
@@ -20,6 +29,7 @@ class Game {
         Page {
             secret=secret==null?"":secret;
             pictures=pictures==null?List.of():pictures;
+            enemies=enemies==null?List.of():enemies;
             text=text==null?"":text;
             links=links==null?List.of():links;
             pins=pins==null?List.of():pins;
@@ -41,7 +51,7 @@ class Game {
             pins.add(card);
             if (scope==null) return new Plan(pages,pins);
             return new Plan(pages.stream().map(p->p.id.equals(scope)?
-                new Page(p.id,p.title,p.text,p.items,p.links,pins,p.secret,p.pictures):p).toList(),globalPins);
+                new Page(p.id,p.title,p.text,p.items,p.links,pins,p.secret,p.pictures,p.enemies):p).toList(),globalPins);
         }
 
         private static void distinct(List<UUID> values) {
@@ -59,6 +69,13 @@ class Game {
                 required(p.title,120);
                 optional(p.text,30000);
                 optional(p.secret,8000);
+                int opponents=0;
+                for(Enemy enemy:p.enemies) {
+                    if(enemy==null) throw invalid("Проверьте состав боя");
+                    enemy.validate();
+                    opponents+=enemy.count;
+                    if(opponents>50) throw invalid("До 50 противников на сцену");
+                }
                 if(p.pictures.size()>10) throw invalid("До 10 изображений на сцену");
                 for(Picture picture:p.pictures) {
                     if(picture==null || picture.imageId==null || picture.markers==null || picture.markers.size()>100)

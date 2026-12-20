@@ -117,7 +117,7 @@ class SessionApi {
                 }
             }
             pages.add(new Page(ids.get(i),label,required(chapter.pages.get(i),30000),List.of(),links,List.of(),"",
-                i==0?pictures:List.of()));
+                i==0?pictures:List.of(),List.of()));
         }
         var plan=new Plan(pages);
         plan.validate();
@@ -438,6 +438,10 @@ class SessionApi {
                 """,id,s.seq+1,event.pageId(),event.type(),encode(event.payload()));
             if(event.payload().containsKey("text")) snapshots.collect(id,encode(event.payload()));
             if ("FINISHED".equals(status)) {
+                db.update("""
+                    UPDATE campaign SET battle=NULL,party_version=party_version+1
+                    WHERE id=(SELECT campaign_id FROM game_session WHERE id=?) AND battle IS NOT NULL
+                    """,id);
                 db.update("""
                     INSERT INTO finished_outbox(session_id,source_version,finished_at,campaign_name)
                     SELECT s.id,s.version,s.updated_at,c.name FROM game_session s

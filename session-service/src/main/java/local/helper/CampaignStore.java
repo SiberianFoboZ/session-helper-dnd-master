@@ -117,7 +117,7 @@ class CampaignStore {
         Plan plan=original.plan;
         if(form.pageId!=null) {
             Page p=plan.page(form.pageId);
-            plan=new Plan(List.of(new Page(p.id(),p.title(),p.text(),p.items(),List.of(),p.pins(),p.secret(),p.pictures())));
+            plan=new Plan(List.of(new Page(p.id(),p.title(),p.text(),p.items(),List.of(),p.pins(),p.secret(),p.pictures(),p.enemies())));
         }
         var pins=plan.pinned();
         var cards=original.cards.stream().filter(c->pins.contains(UUID.fromString(c.path("id").asText()))).toList();
@@ -132,7 +132,7 @@ class CampaignStore {
         for(Page p:plan.pages()) ids.put(p.id(),UUID.randomUUID());
         return new Plan(plan.pages().stream().map(p->new Page(ids.get(p.id()),p.title(),p.text(),
             p.items().stream().map(i->new Item(UUID.randomUUID(),i.text())).toList(),
-            p.links().stream().map(ids::get).toList(),p.pins(),p.secret(),p.pictures())).toList(),plan.globalPins());
+            p.links().stream().map(ids::get).toList(),p.pins(),p.secret(),p.pictures(),p.enemies())).toList(),plan.globalPins());
     }
 
     private void install(UUID session,Material material) {

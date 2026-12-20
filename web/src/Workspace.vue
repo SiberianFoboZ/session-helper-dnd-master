@@ -3,6 +3,7 @@ import { computed, inject, provide, onMounted, onBeforeUnmount, ref, watch, next
 import {worldKey,type Template} from './world'
 const world=inject(worldKey)!
 import SceneMedia from './SceneMedia.vue'
+import Encounter from './Encounter.vue'
 import Formatted from './Formatted.vue'
 import Network from './Network.vue'
 import Recap from './Recap.vue'
@@ -15,8 +16,8 @@ const library=inject(libraryKey)!
 import { Bold, Italic, Heading, List, Quote, ImagePlus, Lock, ArrowDown, ArrowUp, Check, ChevronLeft, ChevronRight, CornerUpLeft, Flag, Play, Plus, Send, Trash2, X, Copy, ArrowUpRight } from 'lucide-vue-next'
 import { get, write, type Detail, type Plan, type Entry, type Journal } from './api'
 
-const props=defineProps<{id:string}>()
-const emit=defineEmits(['changed','finished'])
+const props=defineProps<{id:string,canStartBattle:boolean}>()
+const emit=defineEmits(['changed','finished','battle'])
 const path='sessions/'+props.id
 const openRules=inject(browserKey)!
 const editor=ref<HTMLTextAreaElement>()
@@ -319,6 +320,7 @@ function addPage() {
 function duplicate() {
   const p=page.value
   plan.value.pages.splice(pageIndex.value+1,0,{...p,id:crypto.randomUUID(),title:p.title.slice(0,110)+' · копия',
+    enemies:p.enemies?.map(e=>({...e})),
     pictures:JSON.parse(JSON.stringify(p.pictures||[])),links:[...p.links],pins:[...p.pins],items:p.items.map(i=>({...i,id:crypto.randomUUID()}))})
   pageIndex.value++
 }
@@ -456,7 +458,7 @@ function describe(e:Entry){
           <progress :max="plan.pages.length" :value="count('DONE')"/>
         </template>
         <button v-for="(p,i) in plan.pages" :key="p.id" class="scene" :class="{selected:i===pageIndex}" :disabled="busy" @click="go(i)">
-          <span>{{i+1}}</span><div>{{p.title||'Без названия'}}<small v-if="progress">{{states[state(p.id)]}}</small></div>
+          <span>{{i+1}}</span><div>{{p.title||'Без названия'}}<small v-if="p.enemies?.length">⚔ Бой</small><small v-if="progress">{{states[state(p.id)]}}</small></div>
         </button>
         <button class="link" v-if="draft" :disabled="plan.pages.length>=100||busy" @click="addPage"><Plus/>Страница</button>
         <button class="link" :disabled="busy||saving||!valid" @click="openTemplates">Шаблоны</button>
@@ -504,6 +506,8 @@ function describe(e:Entry){
           <Formatted v-if="preview||/\]\((srd|card|world):/.test(page.text)" :text="page.text"/>
         </template>
         <template v-else><h2>{{page.title}}</h2><Formatted :text="page.text"/></template>
+        <Encounter :key="page.id" :enemies="page.enemies" :draft="draft" :live="live" :locked="busy"
+          :can-start="canStartBattle" @save="page.enemies=$event" @start="emit('battle',$event)"/>
         <div class="secret" v-if="draft||live||page.secret||personalNote">
           <button class="link" :aria-expanded="reveal" @click="reveal=!reveal"><Lock/>{{reveal?'Скрыть заметку мастера':'Заметка мастера'}}</button>
           <template v-if="reveal">
