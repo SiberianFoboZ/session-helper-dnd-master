@@ -18,7 +18,9 @@ class Access implements WebMvcConfigurer, HandlerInterceptor {
     private static final String ACCOUNT = Access.class.getName();
     private final JdbcTemplate db;
 
-    Access(JdbcTemplate db) { this.db=db; }
+    private final Auth auth;
+
+    Access(JdbcTemplate db,Auth auth) { this.db=db; this.auth=auth; }
 
     @Override
     public void addInterceptors(InterceptorRegistry registry) {
@@ -40,7 +42,7 @@ class Access implements WebMvcConfigurer, HandlerInterceptor {
         }
         String pattern=String.valueOf(request.getAttribute(HandlerMapping.BEST_MATCHING_PATTERN_ATTRIBUTE));
         if (pattern.startsWith("/api/v1/auth/")) return true;
-        UUID owner=Auth.current(request);
+        UUID owner=auth.current(request);
         if (owner==null) {
             response.setStatus(401);
             return false;

@@ -45,30 +45,35 @@ class Auth {
     private final JdbcTemplate db;
     private final TransactionTemplate tx;
     private final MailSender mail;
+    private final Optional<Account> localAccount;
     private final String from,host,legacy;
 
-    Auth(JdbcTemplate db,TransactionTemplate tx,MailSender mail,@Value("${mail.from:}") String from,
+    Auth(JdbcTemplate db,TransactionTemplate tx,Optional<Account> localAccount,
+         Optional<MailSender> mail,@Value("${mail.from:}") String from,
          @Value("${spring.mail.host:}") String host,@Value("${legacy.owner.email:}") String legacy) {
         this.db=db;
         this.tx=tx;
-        this.mail=mail;
+        this.localAccount=localAccount;
+        this.mail=mail.orElse(null);
         this.from=from;
         this.host=host;
         this.legacy=legacy.strip();
     }
 
-    private static Account account(HttpServletRequest request) {
+    private Account account(HttpServletRequest request) {
+        if(localAccount.isPresent()) return localAccount.get();
         HttpSession session=request.getSession(false);
         return session==null?null:(Account)session.getAttribute(ACCOUNT);
     }
 
-    static UUID current(HttpServletRequest request) {
+    UUID current(HttpServletRequest request) {
         var account=account(request);
         return account==null?null:account.id;
     }
 
     @GetMapping("/me")
     Map<String,?> me(HttpServletRequest request) {
+        if(localAccount.isPresent()) return Map.of("account",localAccount.get(),"local",true);
         var account=account(request);
         return account==null?Map.of():Map.of("account",account);
     }
@@ -87,12 +92,13 @@ class Auth {
 
     @PostMapping("/code")
     void send(@RequestBody Identity form,HttpServletRequest request) {
+        requireEmailMode();
         String email=Objects.toString(form.email,"").strip().toLowerCase(Locale.ROOT);
         String login=Objects.toString(form.login,"").strip();
         if(email.length()>254 || !email.matches("[a-z0-9_+.-]{1,64}@[a-z0-9.-]+\\.[a-z]{2,63}")
             || !login.matches("[\\p{L}\\p{N}_.-]{2,48}"))
             throw new ResponseStatusException(BAD_REQUEST,"Проверьте адрес и логин из 2–48 букв, цифр или символов _ . -");
-        if(host.isBlank()||from.isBlank())
+        if(mail==null||host.isBlank()||from.isBlank())
             throw new ResponseStatusException(SERVICE_UNAVAILABLE,"Отправка почты не настроена. Укажите SMTP в .env.");
         var challenge=new Challenge(new Identity(email,login));
         tx.executeWithoutResult(status->{
@@ -118,6 +124,7 @@ class Auth {
 
     @PostMapping("/verify")
     Account verify(@RequestBody Confirmation form,HttpServletRequest request) {
+        requireEmailMode();
         var session=request.getSession(false);
         var pending=session==null?null:(Challenge)session.getAttribute(PENDING);
         if(pending==null || !pending.accept(form.code))
@@ -152,8 +159,13 @@ class Auth {
 
     @PostMapping("/logout")
     void logout(HttpServletRequest request) {
+        requireEmailMode();
         var session=request.getSession(false);
         if(session!=null)session.invalidate();
+    }
+
+    private void requireEmailMode() {
+        if(localAccount.isPresent()) throw new ResponseStatusException(NOT_FOUND,"В локальном режиме вход по почте отключён");
     }
 
     @ExceptionHandler(ResponseStatusException.class)

@@ -40,10 +40,10 @@ class HistoryApi {
     void health() {}
 
     private UUID[] scope(String cookie) {
-        if(cookie.isBlank()) throw new ResponseStatusException(HttpStatus.UNAUTHORIZED);
         try {
-            return Objects.requireNonNull(session.get().uri("/api/v1/auth/scope")
-                .header("Cookie",cookie).retrieve()
+            var request=session.get().uri("/api/v1/auth/scope");
+            if(!cookie.isBlank()) request.header("Cookie",cookie);
+            return Objects.requireNonNull(request.retrieve()
                 .onStatus(status->status.value()==401,(req,res)->{throw new ResponseStatusException(HttpStatus.UNAUTHORIZED);})
                 .body(UUID[].class));
         } catch(RestClientException ex) {

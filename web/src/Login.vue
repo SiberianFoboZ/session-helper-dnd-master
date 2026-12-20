@@ -5,6 +5,7 @@ import App from './App.vue'
 
 type Account={id:string,email:string,login:string}
 const account=ref<Account>()
+const local=ref(false)
 const email=ref('')
 const login=ref('')
 const code=ref('')
@@ -31,7 +32,8 @@ async function auth(action:string,data?:object){
 }
 async function check(){
   try{
-    const {account:user}=await auth('me')
+    const {account:user,local:isLocal}=await auth('me')
+    local.value=!!isLocal
     if(ready.value && account.value?.id!==user?.id){location.reload();return}
     account.value=user
     ready.value=true
@@ -72,7 +74,7 @@ async function logout(){
 </script>
 
 <template>
-  <App v-if="account" :login="account.login" @logout="logout"/>
+  <App v-if="account" :login="account.login" :local="local" @logout="logout"/>
   <div v-else class="gate">
     <section class="paper">
       <div class="logo"><Dices/> За ширмой</div>

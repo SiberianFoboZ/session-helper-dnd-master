@@ -1,0 +1,11 @@
+# Docker Compose loads this file only for the default local launch.
+# On a host use docker compose -f compose.yaml up -d --build --wait.
+services:
+  session:
+    environment:
+      SPRING_PROFILES_ACTIVE: local
+      SPRING_MAIL_HOST: ""
+      SPRING_MAIL_USERNAME: ""
+      SPRING_MAIL_PASSWORD: ""
+      MAIL_FROM: ""
+      LEGACY_OWNER_EMAIL: ""

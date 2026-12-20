@@ -16,6 +16,7 @@ services:
   session:
     build: ./session-service
     environment:
+      SPRING_PROFILES_ACTIVE: production
       LEGACY_OWNER_EMAIL: ${LEGACY_OWNER_EMAIL:-}
       MAIL_FROM: ${SMTP_FROM:-${SMTP_USERNAME:-}}
       SPRING_MAIL_HOST: ${SMTP_HOST:-}
