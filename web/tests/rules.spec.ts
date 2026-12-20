@@ -1,4 +1,19 @@
 import {test,expect} from '@playwright/test'
+import {execFileSync} from 'node:child_process'
+import {readFileSync} from 'node:fs'
+
+test('После запуска доступны все записи локального SRD',async({request},info)=>{
+  const out=info.outputPath('bundle')
+  execFileSync(process.execPath,['../catalog-service/prepare.mjs','../rules/srd-5.1/upstream/docs',out])
+  type Entry={id:string,locale:string|null,kind:string}
+  const expected:Entry[]=JSON.parse(readFileSync(out+'/rules.json','utf8'))
+  expect(Number(readFileSync(out+'/count','utf8'))).toBe(expected.length)
+  const response=await request.get('/api/v1/rules/mentions')
+  expect(response.ok()).toBeTruthy()
+  const actual:Entry[]=await response.json()
+  const key=(entry:Entry)=>[entry.id,entry.locale,entry.kind].join('/')
+  expect(actual.filter(entry=>entry.locale!==null).map(key).sort()).toEqual(expected.map(key).sort())
+})
 
 test('Справочник SRD, поиск и редакции',async({request})=>{
   const path='/api/v1/rules'

@@ -78,4 +78,5 @@ if(output) {
   mkdirSync(output,{recursive:true})
   writeFileSync(join(output,'rules.json'),json)
   writeFileSync(join(output,'digest'),digest)
+  writeFileSync(join(output,'count'),String(rows.length))
 }
