@@ -17,6 +17,7 @@ export type Result = {id:string,version:number,status:Session['status']}
 
 export async function get<T>(path:string):Promise<T> {
   const response = await fetch('/api/v1/'+path,{cache:'no-store'})
+  if(response.status===401)location.reload()
   if (!response.ok) throw Error('Не удалось открыть данные. Проверьте подключение.')
   return response.json()
 }
@@ -32,6 +33,7 @@ export async function write<T=Result>(path:string, data:unknown, version?:number
   const headers:Record<string,string> = {'Content-Type':'application/json','Idempotency-Key':key}
   if (version !== undefined) headers['If-Match'] = '"'+version+'"'
   const response = await fetch('/api/v1/'+path,{method,headers,body})
+  if(response.status===401)location.reload()
   if (!response.ok) {
     const problem = await response.json().catch(()=>null)
     throw Error(problem?.message || 'Не удалось сохранить. Повторите действие.')

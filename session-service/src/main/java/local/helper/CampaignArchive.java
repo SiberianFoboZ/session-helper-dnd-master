@@ -42,7 +42,7 @@ class CampaignArchive {
         bundle.set("quests",json.valueToTree(rows("SELECT to_jsonb(q)-'campaign_id' FROM quest_revision q WHERE campaign_id=?",campaign)));
         bundle.set("templates",json.valueToTree(rows("SELECT to_jsonb(t)-'campaign_id' FROM plan_template t WHERE campaign_id=?",campaign)));
         var sessions=rows("""
-            SELECT (to_jsonb(s)-'campaign_id') || jsonb_build_object(
+            SELECT (to_jsonb(s)-'campaign_id'-'owner_id') || jsonb_build_object(
               'journal',coalesce((SELECT jsonb_agg(to_jsonb(e)-'session_id' ORDER BY seq) FROM journal_entry e WHERE session_id=s.id),'[]'),
               'cards',coalesce((SELECT jsonb_agg(data) FROM session_card WHERE session_id=s.id),'[]'),
               'references',coalesce((SELECT jsonb_agg(to_jsonb(r)-'session_id'-'retry_at') FROM session_reference r WHERE session_id=s.id),'[]'))
@@ -105,7 +105,7 @@ class CampaignArchive {
         try {
             UUID campaign=UUID.randomUUID();
             String name=text(bundle,"name",120);
-            db.update("INSERT INTO campaign(id,name) VALUES(?,?)",campaign,name);
+            db.update("INSERT INTO campaign(id,name,owner_id) VALUES(?,?,?)",campaign,name,Access.user());
             if (bundle.has("heroes")) {
                 PartyApi.validateHeroes(bundle.get("heroes"));
                 db.update("UPDATE campaign SET heroes=?::jsonb WHERE id=?",bundle.get("heroes").toString(),campaign);
@@ -180,7 +180,7 @@ class CampaignArchive {
             if(progress.masterNotes==null) throw invalid("Неверные заметки мастера");
             progress.masterNotes.forEach((page,value)->{plan.page(page);required(value,8000);});
             if(status.equals("ACTIVE") && Boolean.TRUE.equals(db.queryForObject(
-                "SELECT EXISTS(SELECT FROM game_session WHERE status='ACTIVE')",Boolean.class)))
+                "SELECT EXISTS(SELECT FROM game_session WHERE status='ACTIVE' AND owner_id=?)",Boolean.class,Access.user())))
                 throw new ResponseStatusException(CONFLICT,"Завершите текущую игру перед импортом активной сессии");
         }
         db.update("""

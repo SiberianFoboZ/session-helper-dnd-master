@@ -4,6 +4,10 @@ import org.springframework.http.HttpStatus;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.server.ResponseStatusException;
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.web.client.RestClient;
+import org.springframework.web.client.RestClientException;
+import org.springframework.http.client.SimpleClientHttpRequestFactory;
 
 import java.nio.charset.StandardCharsets;
 import java.sql.Timestamp;
@@ -22,23 +26,48 @@ class HistoryApi {
         FROM session_index
         """;
 
-    HistoryApi(JdbcTemplate db) {this.db=db;}
+    private final RestClient session;
+
+    HistoryApi(JdbcTemplate db,@Value("${session.url:http://session:8080}") String url) {
+        this.db=db;
+        var factory=new SimpleClientHttpRequestFactory();
+        factory.setConnectTimeout(2000);
+        factory.setReadTimeout(5000);
+        session=RestClient.builder().baseUrl(url).requestFactory(factory).build();
+    }
+
+    @GetMapping("/health")
+    void health() {}
+
+    private UUID[] scope(String cookie) {
+        if(cookie.isBlank()) throw new ResponseStatusException(HttpStatus.UNAUTHORIZED);
+        try {
+            return Objects.requireNonNull(session.get().uri("/api/v1/auth/scope")
+                .header("Cookie",cookie).retrieve()
+                .onStatus(status->status.value()==401,(req,res)->{throw new ResponseStatusException(HttpStatus.UNAUTHORIZED);})
+                .body(UUID[].class));
+        } catch(RestClientException ex) {
+            throw new ResponseStatusException(HttpStatus.SERVICE_UNAVAILABLE);
+        }
+    }
 
     @GetMapping("/{id}")
-    Map<String,Object> detail(@PathVariable UUID id) {
-        return db.queryForList(SELECT+"WHERE session_id=?",id).stream().findFirst()
+    Map<String,Object> detail(@PathVariable UUID id,@RequestHeader(value="Cookie",defaultValue="") String cookie) {
+        return db.queryForList(SELECT+"WHERE session_id=? AND campaign_id=ANY(?)",id,scope(cookie)).stream().findFirst()
             .orElseThrow(()->new ResponseStatusException(HttpStatus.NOT_FOUND));
     }
 
     @GetMapping
-    Map<String,Object> list(@RequestParam(required=false) UUID campaignId,
+    Map<String,Object> list(@RequestHeader(value="Cookie",defaultValue="") String cookie,
+            @RequestParam(required=false) UUID campaignId,
             @RequestParam(required=false) Instant from,@RequestParam(required=false) Instant to,
             @RequestParam(defaultValue="") String q,@RequestParam(required=false) String cursor,
             @RequestParam(defaultValue="30") int limit) {
         if(limit<1||limit>100||q.length()>300||from!=null&&to!=null&&!from.isBefore(to))
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST);
         var args=new ArrayList<Object>();
-        String sql=SELECT+"WHERE TRUE";
+        String sql=SELECT+"WHERE campaign_id=ANY(?)";
+        args.add(scope(cookie));
         if(campaignId!=null) {sql+=" AND campaign_id=?";args.add(campaignId);}
         if(from!=null) {sql+=" AND finished_at>=?";args.add(Timestamp.from(from));}
         if(to!=null) {sql+=" AND finished_at<?";args.add(Timestamp.from(to));}

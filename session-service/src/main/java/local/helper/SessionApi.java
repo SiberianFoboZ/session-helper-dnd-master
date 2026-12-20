@@ -81,10 +81,10 @@ class SessionApi {
             CROSS JOIN LATERAL jsonb_array_elements(s.plan->'pages') WITH ORDINALITY AS pages(p,n)
             CROSS JOIN LATERAL (SELECT regexp_replace(p->>'text',
                 '\\[([^]]+)\\]\\((srd|world|card):[a-z0-9./_-]+\\)','\\1','g') AS body) plain
-            WHERE strpos(lower(body),lower(?))>0 OR strpos(lower(p->>'title'),lower(?))>0
-               OR strpos(lower(s.title),lower(?))>0 OR strpos(lower(c.name),lower(?))>0
+            WHERE c.owner_id=? AND (strpos(lower(body),lower(?))>0 OR strpos(lower(p->>'title'),lower(?))>0
+               OR strpos(lower(s.title),lower(?))>0 OR strpos(lower(c.name),lower(?))>0)
             ORDER BY s.updated_at DESC,s.id,n LIMIT 31 OFFSET ?
-            """,term,term,term,term,term,offset));
+            """,term,Access.user(),term,term,term,term,offset));
     }
 
     private Plan bookPlan(UUID campaign,Chapter chapter,String title) {
@@ -131,7 +131,7 @@ class SessionApi {
             if(book.chapters==null||book.chapters.isEmpty()||book.chapters.size()>300)
                 throw invalid("Выберите от 1 до 300 глав");
             UUID campaign=UUID.randomUUID();
-            db.update("INSERT INTO campaign(id,name) VALUES(?,?)",campaign,required(book.name,120).strip());
+            db.update("INSERT INTO campaign(id,name,owner_id) VALUES(?,?,?)",campaign,required(book.name,120).strip(),Access.user());
             int order=0;
             var seen=new HashSet<UUID>();
             for(var chapter:book.chapters) {
@@ -176,7 +176,7 @@ class SessionApi {
 
     @GetMapping("/campaigns")
     Map<String,?> campaigns() {
-        return Map.of("items",db.queryForList("SELECT id,name FROM campaign ORDER BY created_at DESC"));
+        return Map.of("items",db.queryForList("SELECT id,name FROM campaign WHERE owner_id=? ORDER BY created_at DESC",Access.user()));
     }
 
     @PostMapping("/campaigns")
@@ -185,7 +185,7 @@ class SessionApi {
                                                   @RequestBody CampaignForm form) {
         return write(key,List.of("campaign",form),CREATED,() -> {
             UUID id = UUID.randomUUID();
-            db.update("INSERT INTO campaign(id,name) VALUES (?,?)",id,required(form.name,120).strip());
+            db.update("INSERT INTO campaign(id,name,owner_id) VALUES (?,?,?)",id,required(form.name,120).strip(),Access.user());
             return new Result(id,1,null,0,null);
         });
     }
@@ -303,8 +303,8 @@ class SessionApi {
     Map<String,?> sessions(@RequestParam(required=false) String status) {
         return Map.of("items",db.queryForList("""
             SELECT id,campaign_id AS "campaignId",title,status,version,updated_at AS "updatedAt",summary
-            FROM game_session WHERE (?::text IS NULL OR status=?) ORDER BY updated_at DESC,id DESC
-            """,status,status));
+            FROM game_session WHERE owner_id=? AND (?::text IS NULL OR status=?) ORDER BY updated_at DESC,id DESC
+            """,Access.user(),status,status));
     }
 
     @PostMapping("/sessions")
@@ -312,8 +312,8 @@ class SessionApi {
     public ResponseEntity<Result> createSession(@RequestHeader("Idempotency-Key") UUID key,
                                                  @RequestBody SessionForm form) {
         return write(key,List.of("session",form),CREATED,() -> {
-            if (!Boolean.TRUE.equals(db.queryForObject("SELECT EXISTS(SELECT 1 FROM campaign WHERE id=?)",
-                    Boolean.class,form.campaignId))) throw invalid("Выберите кампанию");
+            if (!Boolean.TRUE.equals(db.queryForObject("SELECT EXISTS(SELECT 1 FROM campaign WHERE id=? AND owner_id=?)",
+                    Boolean.class,form.campaignId,Access.user()))) throw invalid("Выберите кампанию");
             UUID id = UUID.randomUUID();
             Plan plan = new Plan(List.of(new Page(UUID.randomUUID(),"План","",List.of())));
             db.update("INSERT INTO game_session(id,campaign_id,title,plan) VALUES (?,?,?,?::jsonb)",
@@ -548,7 +548,7 @@ class SessionApi {
     }
 
     private ResponseEntity<Result> replay(UUID key,String fingerprint,HttpStatus code) {
-        var rows=db.queryForList("SELECT fingerprint,response::text AS result FROM request_result WHERE key=?",key);
+        var rows=db.queryForList("SELECT fingerprint,response::text AS result FROM request_result WHERE key=? AND owner_id=?",key,Access.user());
         if(rows.isEmpty()) return null;
         var row=rows.getFirst();
         if(!fingerprint.equals(row.get("fingerprint"))) throw new ResponseStatusException(CONFLICT,"Ключ повтора уже использован");
@@ -559,10 +559,10 @@ class SessionApi {
     private ResponseEntity<Result> write(UUID key,Object input,HttpStatus code,Supplier<Result> action) {
         String fingerprint=fingerprint(input);
         Result result;
-        if (db.update("INSERT INTO request_result(key,fingerprint) VALUES (?,?) ON CONFLICT DO NOTHING",
-                key,fingerprint) == 1) {
+        if (db.update("INSERT INTO request_result(key,fingerprint,owner_id) VALUES (?,?,?) ON CONFLICT DO NOTHING",
+                key,fingerprint,Access.user()) == 1) {
             result = action.get();
-            db.update("UPDATE request_result SET response=?::jsonb WHERE key=?",encode(result),key);
+            db.update("UPDATE request_result SET response=?::jsonb WHERE key=? AND owner_id=?",encode(result),key,Access.user());
         } else {
             return replay(key,fingerprint,code);
         }

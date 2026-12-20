@@ -299,6 +299,7 @@ defineExpose({open})
         </template>
       </fieldset>
       <p v-if="locked&&!busy">Карточки уже сохранены. Повтор завершит перенос глав без дублирования.</p>
+      <small v-if="review">Кампанию увидите только вы. Карточки из PDF попадут в общую библиотеку всех мастеров.</small>
       <button v-if="review" :disabled="busy" @click="save"><FileUp/>{{locked?'Повторить':'Создать кампанию и карточки'}}</button>
     </template>
   </dialog>

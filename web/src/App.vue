@@ -1,5 +1,8 @@
 <script setup lang="ts">
 import { computed, onMounted, provide, ref } from 'vue'
+import { LogOut } from 'lucide-vue-next'
+defineProps<{login:string}>()
+defineEmits(['logout'])
 import Models from './Models.vue'
 import BookSearch from './BookSearch.vue'
 import BookImport from './BookImport.vue'
@@ -147,6 +150,7 @@ async function create() {
       <small>● Идёт игра</small>{{active.title}}<span>Продолжить <ArrowRight/></span>
     </a>
     <Models/>
+    <button class="browse" @click="$emit('logout')"><LogOut/>Выйти · {{login}}</button>
   </aside>
   <Quests v-if="campaign" ref="quests" :key="'quests-'+campaign+selected" :campaign="campaign" :session="games.find(g=>g.id===selected)"/>
   <World v-if="campaign" :key="campaign" ref="world" :campaign="campaign" :name="current?.name"/>

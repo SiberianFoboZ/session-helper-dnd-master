@@ -177,6 +177,7 @@ defineExpose({open})
       <h2 class="grow">{{draft?(editing?'Изменить':'Создать')+' · '+kinds[draft.type]:'Мои карточки'}}</h2>
       <button class="icon" aria-label="Закрыть карточки" :disabled="busy&&!!draft" @click="close"><X/></button>
     </div>
+    <small v-if="!local">Общая библиотека. Все мастера на этом сервере могут читать и изменять карточки.</small>
     <div class="alert" role="alert" v-if="error">{{error}}</div>
     <CardEditor v-if="draft" :card="draft" :busy="busy" @save="save"/>
     <template v-else-if="card">
