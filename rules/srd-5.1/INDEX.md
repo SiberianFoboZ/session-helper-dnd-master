@@ -1,0 +1,813 @@
+# Указатель SRD 5.1
+
+[Источник и авторы](README.md) · [Задача перевода](../../docs/srd.md#ru-01)
+
+Язык определён приблизительно по буквам во всём файле. EN — нет кириллицы, RU — кириллицы более чем вчетверо больше, чем латиницы, MIX — остальные. Метки помогают распределить вычитку. В сборниках показан первый заголовок.
+
+| Раздел | RU | MIX | EN | Всего |
+|---|---:|---:|---:|---:|
+| Заклинания | 0 | 0 | 320 | 320 |
+| Магические предметы | 0 | 0 | 241 | 241 |
+| Отдельные карточки существ | 0 | 0 | 127 | 127 |
+| Мастер и сборные бестиарии | 10 | 0 | 0 | 10 |
+| Магия и списки заклинаний | 2 | 0 | 3 | 5 |
+| Правила и характеристики | 16 | 0 | 0 | 16 |
+| Бой | 8 | 0 | 0 | 8 |
+| Персонажи и классовые способности | 26 | 0 | 0 | 26 |
+| Приключения и снаряжение | 15 | 0 | 0 | 15 |
+| Всего | 77 | 0 | 691 | 768 |
+
+## Заклинания
+
+- EN [Acid Arrow](upstream/docs/spellcasting/spells/acid_arrow.md) · acid_arrow
+- EN [Acid Splash](upstream/docs/spellcasting/spells/acid_splash.md) · acid_splash
+- EN [Aid](upstream/docs/spellcasting/spells/aid.md) · aid
+- EN [Alarm](upstream/docs/spellcasting/spells/alarm.md) · alarm
+- EN [Alter Self](upstream/docs/spellcasting/spells/alter_self.md) · alter_self
+- EN [Animal Friendship](upstream/docs/spellcasting/spells/animal_friendship.md) · animal_friendship
+- EN [Animal Messenger](upstream/docs/spellcasting/spells/animal_messenger.md) · animal_messenger
+- EN [Animal Shapes](upstream/docs/spellcasting/spells/animal_shapes.md) · animal_shapes
+- EN [Animate Dead](upstream/docs/spellcasting/spells/animate_dead.md) · animate_dead
+- EN [Animate Objects](upstream/docs/spellcasting/spells/animate_objects.md) · animate_objects
+- EN [Antilife Shell](upstream/docs/spellcasting/spells/antilife_shell.md) · antilife_shell
+- EN [Antimagic Field](upstream/docs/spellcasting/spells/antimagic_field.md) · antimagic_field
+- EN [Antipathy/Sympathy](upstream/docs/spellcasting/spells/antipathysympathy.md) · antipathysympathy
+- EN [Arcane Eye](upstream/docs/spellcasting/spells/arcane_eye.md) · arcane_eye
+- EN [Arcane Hand](upstream/docs/spellcasting/spells/arcane_hand.md) · arcane_hand
+- EN [Arcane Lock](upstream/docs/spellcasting/spells/arcane_lock.md) · arcane_lock
+- EN [Arcane Sword](upstream/docs/spellcasting/spells/arcane_sword.md) · arcane_sword
+- EN [Arcanist's Magic Aura](upstream/docs/spellcasting/spells/arcanists_magic_aura.md) · arcanists_magic_aura
+- EN [Astral Projection](upstream/docs/spellcasting/spells/astral_projection.md) · astral_projection
+- EN [Augury](upstream/docs/spellcasting/spells/augury.md) · augury
+- EN [Awaken](upstream/docs/spellcasting/spells/awaken.md) · awaken
+- EN [Bane](upstream/docs/spellcasting/spells/bane.md) · bane
+- EN [Banishment](upstream/docs/spellcasting/spells/banishment.md) · banishment
+- EN [Barkskin](upstream/docs/spellcasting/spells/barkskin.md) · barkskin
+- EN [Beacon of Hope](upstream/docs/spellcasting/spells/beacon_of_hope.md) · beacon_of_hope
+- EN [Bestow Curse](upstream/docs/spellcasting/spells/bestow_curse.md) · bestow_curse
+- EN [Black Tentacles](upstream/docs/spellcasting/spells/black_tentacles.md) · black_tentacles
+- EN [Blade Barrier](upstream/docs/spellcasting/spells/blade_barrier.md) · blade_barrier
+- EN [Bless](upstream/docs/spellcasting/spells/bless.md) · bless
+- EN [Blight](upstream/docs/spellcasting/spells/blight.md) · blight
+- EN [Blindness/Deafness](upstream/docs/spellcasting/spells/blindnessdeafness.md) · blindnessdeafness
+- EN [Blink](upstream/docs/spellcasting/spells/blink.md) · blink
+- EN [Blur](upstream/docs/spellcasting/spells/blur.md) · blur
+- EN [Branding Smite](upstream/docs/spellcasting/spells/branding_smite.md) · branding_smite
+- EN [Burning Hands](upstream/docs/spellcasting/spells/burning_hands.md) · burning_hands
+- EN [Call Lightning](upstream/docs/spellcasting/spells/call_lightning.md) · call_lightning
+- EN [Calm Emotions](upstream/docs/spellcasting/spells/calm_emotions.md) · calm_emotions
+- EN [Chain Lightning](upstream/docs/spellcasting/spells/chain_lightning.md) · chain_lightning
+- EN [Charm Person](upstream/docs/spellcasting/spells/charm_person.md) · charm_person
+- EN [Chill Touch](upstream/docs/spellcasting/spells/chill_touch.md) · chill_touch
+- EN [Circle of Death](upstream/docs/spellcasting/spells/circle_of_death.md) · circle_of_death
+- EN [Clairvoyance](upstream/docs/spellcasting/spells/clairvoyance.md) · clairvoyance
+- EN [Clone](upstream/docs/spellcasting/spells/clone.md) · clone
+- EN [Cloudkill](upstream/docs/spellcasting/spells/cloudkill.md) · cloudkill
+- EN [Color Spray](upstream/docs/spellcasting/spells/color_spray.md) · color_spray
+- EN [Command](upstream/docs/spellcasting/spells/command.md) · command
+- EN [Commune](upstream/docs/spellcasting/spells/commune.md) · commune
+- EN [Commune with Nature](upstream/docs/spellcasting/spells/commune_with_nature.md) · commune_with_nature
+- EN [Comprehend Languages](upstream/docs/spellcasting/spells/comprehend_languages.md) · comprehend_languages
+- EN [Compulsion](upstream/docs/spellcasting/spells/compulsion.md) · compulsion
+- EN [Cone of Cold](upstream/docs/spellcasting/spells/cone_of_cold.md) · cone_of_cold
+- EN [Confusion](upstream/docs/spellcasting/spells/confusion.md) · confusion
+- EN [Conjure Animals](upstream/docs/spellcasting/spells/conjure_animals.md) · conjure_animals
+- EN [Conjure Celestial](upstream/docs/spellcasting/spells/conjure_celestial.md) · conjure_celestial
+- EN [Conjure Elemental](upstream/docs/spellcasting/spells/conjure_elemental.md) · conjure_elemental
+- EN [Conjure Fey](upstream/docs/spellcasting/spells/conjure_fey.md) · conjure_fey
+- EN [Conjure Minor Elementals](upstream/docs/spellcasting/spells/conjure_minor_elementals.md) · conjure_minor_elementals
+- EN [Conjure Woodland Beings](upstream/docs/spellcasting/spells/conjure_woodland_beings.md) · conjure_woodland_beings
+- EN [Contact Other Plane](upstream/docs/spellcasting/spells/contact_other_plane.md) · contact_other_plane
+- EN [Contagion](upstream/docs/spellcasting/spells/contagion.md) · contagion
+- EN [Contingency](upstream/docs/spellcasting/spells/contingency.md) · contingency
+- EN [Continual Flame](upstream/docs/spellcasting/spells/continual_flame.md) · continual_flame
+- EN [Control Water](upstream/docs/spellcasting/spells/control_water.md) · control_water
+- EN [Control Weather](upstream/docs/spellcasting/spells/control_weather.md) · control_weather
+- EN [Counterspell](upstream/docs/spellcasting/spells/counterspell.md) · counterspell
+- EN [Create Food and Water](upstream/docs/spellcasting/spells/create_food_and_water.md) · create_food_and_water
+- EN [Create or Destroy Water](upstream/docs/spellcasting/spells/create_or_destroy_water.md) · create_or_destroy_water
+- EN [Create Undead](upstream/docs/spellcasting/spells/create_undead.md) · create_undead
+- EN [Creation](upstream/docs/spellcasting/spells/creation.md) · creation
+- EN [Cure Wounds](upstream/docs/spellcasting/spells/cure_wounds.md) · cure_wounds
+- EN [Dancing Lights](upstream/docs/spellcasting/spells/dancing_lights.md) · dancing_lights
+- EN [Darkness](upstream/docs/spellcasting/spells/darkness.md) · darkness
+- EN [Darkvision](upstream/docs/spellcasting/spells/darkvision.md) · darkvision
+- EN [Daylight](upstream/docs/spellcasting/spells/daylight.md) · daylight
+- EN [Death Ward](upstream/docs/spellcasting/spells/death_ward.md) · death_ward
+- EN [Delayed Blast Fireball](upstream/docs/spellcasting/spells/delayed_blast_fireball.md) · delayed_blast_fireball
+- EN [Demiplane](upstream/docs/spellcasting/spells/demiplane.md) · demiplane
+- EN [Detect Evil and Good](upstream/docs/spellcasting/spells/detect_evil_and_good.md) · detect_evil_and_good
+- EN [Detect Magic](upstream/docs/spellcasting/spells/detect_magic.md) · detect_magic
+- EN [Detect Poison and Disease](upstream/docs/spellcasting/spells/detect_poison_and_disease.md) · detect_poison_and_disease
+- EN [Detect Thoughts](upstream/docs/spellcasting/spells/detect_thoughts.md) · detect_thoughts
+- EN [Dimension Door](upstream/docs/spellcasting/spells/dimension_door.md) · dimension_door
+- EN [Disguise Self](upstream/docs/spellcasting/spells/disguise_self.md) · disguise_self
+- EN [Disintegrate](upstream/docs/spellcasting/spells/disintegrate.md) · disintegrate
+- EN [Dispel Evil and Good](upstream/docs/spellcasting/spells/dispel_evil_and_good.md) · dispel_evil_and_good
+- EN [Dispel Magic](upstream/docs/spellcasting/spells/dispel_magic.md) · dispel_magic
+- EN [Divination](upstream/docs/spellcasting/spells/divination.md) · divination
+- EN [Divine Favor](upstream/docs/spellcasting/spells/divine_favor.md) · divine_favor
+- EN [Divine Word](upstream/docs/spellcasting/spells/divine_word.md) · divine_word
+- EN [Dominate Beast](upstream/docs/spellcasting/spells/dominate_beast.md) · dominate_beast
+- EN [Dominate Monster](upstream/docs/spellcasting/spells/dominate_monster.md) · dominate_monster
+- EN [Dominate Person](upstream/docs/spellcasting/spells/dominate_person.md) · dominate_person
+- EN [Dream](upstream/docs/spellcasting/spells/dream.md) · dream
+- EN [Druidcraft](upstream/docs/spellcasting/spells/druidcraft.md) · druidcraft
+- EN [Earthquake](upstream/docs/spellcasting/spells/earthquake.md) · earthquake
+- EN [Eldritch Blast](upstream/docs/spellcasting/spells/eldritch_blast.md) · eldritch_blast
+- EN [Enhance Ability](upstream/docs/spellcasting/spells/enhance_ability.md) · enhance_ability
+- EN [Enlarge/Reduce](upstream/docs/spellcasting/spells/enlargereduce.md) · enlargereduce
+- EN [Entangle](upstream/docs/spellcasting/spells/entangle.md) · entangle
+- EN [Enthrall](upstream/docs/spellcasting/spells/enthrall.md) · enthrall
+- EN [Etherealness](upstream/docs/spellcasting/spells/etherealness.md) · etherealness
+- EN [Expeditious Retreat](upstream/docs/spellcasting/spells/expeditious_retreat.md) · expeditious_retreat
+- EN [Eyebite](upstream/docs/spellcasting/spells/eyebite.md) · eyebite
+- EN [Fabricate](upstream/docs/spellcasting/spells/fabricate.md) · fabricate
+- EN [Faerie Fire](upstream/docs/spellcasting/spells/faerie_fire.md) · faerie_fire
+- EN [Faithful Hound](upstream/docs/spellcasting/spells/faithful_hound.md) · faithful_hound
+- EN [False Life](upstream/docs/spellcasting/spells/false_life.md) · false_life
+- EN [Fear](upstream/docs/spellcasting/spells/fear.md) · fear
+- EN [Feather Fall](upstream/docs/spellcasting/spells/feather_fall.md) · feather_fall
+- EN [Feeblemind](upstream/docs/spellcasting/spells/feeblemind.md) · feeblemind
+- EN [Find Familiar](upstream/docs/spellcasting/spells/find_familiar.md) · find_familiar
+- EN [Find Steed](upstream/docs/spellcasting/spells/find_steed.md) · find_steed
+- EN [Find the Path](upstream/docs/spellcasting/spells/find_the_path.md) · find_the_path
+- EN [Find Traps](upstream/docs/spellcasting/spells/find_traps.md) · find_traps
+- EN [Finger of Death](upstream/docs/spellcasting/spells/finger_of_death.md) · finger_of_death
+- EN [Fire Bolt](upstream/docs/spellcasting/spells/fire_bolt.md) · fire_bolt
+- EN [Fire Shield](upstream/docs/spellcasting/spells/fire_shield.md) · fire_shield
+- EN [Fire Storm](upstream/docs/spellcasting/spells/fire_storm.md) · fire_storm
+- EN [Fireball](upstream/docs/spellcasting/spells/fireball.md) · fireball
+- EN [Flame Blade](upstream/docs/spellcasting/spells/flame_blade.md) · flame_blade
+- EN [Flame Strike](upstream/docs/spellcasting/spells/flame_strike.md) · flame_strike
+- EN [Flaming Sphere](upstream/docs/spellcasting/spells/flaming_sphere.md) · flaming_sphere
+- EN [Flesh to Stone](upstream/docs/spellcasting/spells/flesh_to_stone.md) · flesh_to_stone
+- EN [Floating Disk](upstream/docs/spellcasting/spells/floating_disk.md) · floating_disk
+- EN [Fly](upstream/docs/spellcasting/spells/fly.md) · fly
+- EN [Fog Cloud](upstream/docs/spellcasting/spells/fog_cloud.md) · fog_cloud
+- EN [Forbiddance](upstream/docs/spellcasting/spells/forbiddance.md) · forbiddance
+- EN [Forcecage](upstream/docs/spellcasting/spells/forcecage.md) · forcecage
+- EN [Foresight](upstream/docs/spellcasting/spells/foresight.md) · foresight
+- EN [Freedom of Movement](upstream/docs/spellcasting/spells/freedom_of_movement.md) · freedom_of_movement
+- EN [Freezing Sphere](upstream/docs/spellcasting/spells/freezing_sphere.md) · freezing_sphere
+- EN [Gaseous Form](upstream/docs/spellcasting/spells/gaseous_form.md) · gaseous_form
+- EN [Gate](upstream/docs/spellcasting/spells/gate.md) · gate
+- EN [Geas](upstream/docs/spellcasting/spells/geas.md) · geas
+- EN [Gentle Repose](upstream/docs/spellcasting/spells/gentle_repose.md) · gentle_repose
+- EN [Giant Insect](upstream/docs/spellcasting/spells/giant_insect.md) · giant_insect
+- EN [Glibness](upstream/docs/spellcasting/spells/glibness.md) · glibness
+- EN [Globe of Invulnerability](upstream/docs/spellcasting/spells/globe_of_invulnerability.md) · globe_of_invulnerability
+- EN [Glyph of Warding](upstream/docs/spellcasting/spells/glyph_of_warding.md) · glyph_of_warding
+- EN [Goodberry](upstream/docs/spellcasting/spells/goodberry.md) · goodberry
+- EN [Grease](upstream/docs/spellcasting/spells/grease.md) · grease
+- EN [Greater Invisibility](upstream/docs/spellcasting/spells/greater_invisibility.md) · greater_invisibility
+- EN [Greater Restoration](upstream/docs/spellcasting/spells/greater_restoration.md) · greater_restoration
+- EN [Guardian of Faith](upstream/docs/spellcasting/spells/guardian_of_faith.md) · guardian_of_faith
+- EN [Guards and Wards](upstream/docs/spellcasting/spells/guards_and_wards.md) · guards_and_wards
+- EN [Guidance](upstream/docs/spellcasting/spells/guidance.md) · guidance
+- EN [Guiding Bolt](upstream/docs/spellcasting/spells/guiding_bolt.md) · guiding_bolt
+- EN [Gust of Wind](upstream/docs/spellcasting/spells/gust_of_wind.md) · gust_of_wind
+- EN [Hallow](upstream/docs/spellcasting/spells/hallow.md) · hallow
+- EN [Hallucinatory Terrain](upstream/docs/spellcasting/spells/hallucinatory_terrain.md) · hallucinatory_terrain
+- EN [Harm](upstream/docs/spellcasting/spells/harm.md) · harm
+- EN [Haste](upstream/docs/spellcasting/spells/haste.md) · haste
+- EN [Heal](upstream/docs/spellcasting/spells/heal.md) · heal
+- EN [Healing Word](upstream/docs/spellcasting/spells/healing_word.md) · healing_word
+- EN [Heat Metal](upstream/docs/spellcasting/spells/heat_metal.md) · heat_metal
+- EN [Hellish Rebuke](upstream/docs/spellcasting/spells/hellish_rebuke.md) · hellish_rebuke
+- EN [Heroes' Feast](upstream/docs/spellcasting/spells/heroes_feast.md) · heroes_feast
+- EN [Heroism](upstream/docs/spellcasting/spells/heroism.md) · heroism
+- EN [Hideous Laughter](upstream/docs/spellcasting/spells/hideous_laughter.md) · hideous_laughter
+- EN [Hold Monster](upstream/docs/spellcasting/spells/hold_monster.md) · hold_monster
+- EN [Hold Person](upstream/docs/spellcasting/spells/hold_person.md) · hold_person
+- EN [Holy Aura](upstream/docs/spellcasting/spells/holy_aura.md) · holy_aura
+- EN [Hunter's Mark](upstream/docs/spellcasting/spells/hunters_mark.md) · hunters_mark
+- EN [Hypnotic Pattern](upstream/docs/spellcasting/spells/hypnotic_pattern.md) · hypnotic_pattern
+- EN [Ice Storm](upstream/docs/spellcasting/spells/ice_storm.md) · ice_storm
+- EN [Identify](upstream/docs/spellcasting/spells/identify.md) · identify
+- EN [Illusory Script](upstream/docs/spellcasting/spells/illusory_script.md) · illusory_script
+- EN [Imprisonment](upstream/docs/spellcasting/spells/imprisonment.md) · imprisonment
+- EN [Incendiary Cloud](upstream/docs/spellcasting/spells/incendiary_cloud.md) · incendiary_cloud
+- EN [Spells](upstream/docs/spellcasting/spells/index.md) · index
+- EN [Inflict Wounds](upstream/docs/spellcasting/spells/inflict_wounds.md) · inflict_wounds
+- EN [Insect Plague](upstream/docs/spellcasting/spells/insect_plague.md) · insect_plague
+- EN [Instant Summons](upstream/docs/spellcasting/spells/instant_summons.md) · instant_summons
+- EN [Invisibility](upstream/docs/spellcasting/spells/invisibility.md) · invisibility
+- EN [Irresistible Dance](upstream/docs/spellcasting/spells/irresistible_dance.md) · irresistible_dance
+- EN [Jump](upstream/docs/spellcasting/spells/jump.md) · jump
+- EN [Knock](upstream/docs/spellcasting/spells/knock.md) · knock
+- EN [Legend Lore](upstream/docs/spellcasting/spells/legend_lore.md) · legend_lore
+- EN [Lesser Restoration](upstream/docs/spellcasting/spells/lesser_restoration.md) · lesser_restoration
+- EN [Levitate](upstream/docs/spellcasting/spells/levitate.md) · levitate
+- EN [Light](upstream/docs/spellcasting/spells/light.md) · light
+- EN [Lightning Bolt](upstream/docs/spellcasting/spells/lightning_bolt.md) · lightning_bolt
+- EN [Locate Animals or Plants](upstream/docs/spellcasting/spells/locate_animals_or_plants.md) · locate_animals_or_plants
+- EN [Locate Creature](upstream/docs/spellcasting/spells/locate_creature.md) · locate_creature
+- EN [Locate Object](upstream/docs/spellcasting/spells/locate_object.md) · locate_object
+- EN [Longstrider](upstream/docs/spellcasting/spells/longstrider.md) · longstrider
+- EN [Mage Armor](upstream/docs/spellcasting/spells/mage_armor.md) · mage_armor
+- EN [Mage Hand](upstream/docs/spellcasting/spells/mage_hand.md) · mage_hand
+- EN [Magic Circle](upstream/docs/spellcasting/spells/magic_circle.md) · magic_circle
+- EN [Magic Jar](upstream/docs/spellcasting/spells/magic_jar.md) · magic_jar
+- EN [Magic Missile](upstream/docs/spellcasting/spells/magic_missile.md) · magic_missile
+- EN [Magic Mouth](upstream/docs/spellcasting/spells/magic_mouth.md) · magic_mouth
+- EN [Magic Weapon](upstream/docs/spellcasting/spells/magic_weapon.md) · magic_weapon
+- EN [Magnificent Mansion](upstream/docs/spellcasting/spells/magnificent_mansion.md) · magnificent_mansion
+- EN [Major Image](upstream/docs/spellcasting/spells/major_image.md) · major_image
+- EN [Mass Cure Wounds](upstream/docs/spellcasting/spells/mass_cure_wounds.md) · mass_cure_wounds
+- EN [Mass Heal](upstream/docs/spellcasting/spells/mass_heal.md) · mass_heal
+- EN [Mass Healing Word](upstream/docs/spellcasting/spells/mass_healing_word.md) · mass_healing_word
+- EN [Mass Suggestion](upstream/docs/spellcasting/spells/mass_suggestion.md) · mass_suggestion
+- EN [Maze](upstream/docs/spellcasting/spells/maze.md) · maze
+- EN [Meld into Stone](upstream/docs/spellcasting/spells/meld_into_stone.md) · meld_into_stone
+- EN [Mending](upstream/docs/spellcasting/spells/mending.md) · mending
+- EN [Message](upstream/docs/spellcasting/spells/message.md) · message
+- EN [Meteor Swarm](upstream/docs/spellcasting/spells/meteor_swarm.md) · meteor_swarm
+- EN [Mind Blank](upstream/docs/spellcasting/spells/mind_blank.md) · mind_blank
+- EN [Minor Illusion](upstream/docs/spellcasting/spells/minor_illusion.md) · minor_illusion
+- EN [Mirage Arcane](upstream/docs/spellcasting/spells/mirage_arcane.md) · mirage_arcane
+- EN [Mirror Image](upstream/docs/spellcasting/spells/mirror_image.md) · mirror_image
+- EN [Mislead](upstream/docs/spellcasting/spells/mislead.md) · mislead
+- EN [Misty Step](upstream/docs/spellcasting/spells/misty_step.md) · misty_step
+- EN [Modify Memory](upstream/docs/spellcasting/spells/modify_memory.md) · modify_memory
+- EN [Moonbeam](upstream/docs/spellcasting/spells/moonbeam.md) · moonbeam
+- EN [Move Earth](upstream/docs/spellcasting/spells/move_earth.md) · move_earth
+- EN [Nondetection](upstream/docs/spellcasting/spells/nondetection.md) · nondetection
+- EN [Pass without Trace](upstream/docs/spellcasting/spells/pass_without_trace.md) · pass_without_trace
+- EN [Passwall](upstream/docs/spellcasting/spells/passwall.md) · passwall
+- EN [Phantasmal Killer](upstream/docs/spellcasting/spells/phantasmal_killer.md) · phantasmal_killer
+- EN [Phantom Steed](upstream/docs/spellcasting/spells/phantom_steed.md) · phantom_steed
+- EN [Planar Ally](upstream/docs/spellcasting/spells/planar_ally.md) · planar_ally
+- EN [Planar Binding](upstream/docs/spellcasting/spells/planar_binding.md) · planar_binding
+- EN [Plane Shift](upstream/docs/spellcasting/spells/plane_shift.md) · plane_shift
+- EN [Plant Growth](upstream/docs/spellcasting/spells/plant_growth.md) · plant_growth
+- EN [Poison Spray](upstream/docs/spellcasting/spells/poison_spray.md) · poison_spray
+- EN [Polymorph](upstream/docs/spellcasting/spells/polymorph.md) · polymorph
+- EN [Power Word Kill](upstream/docs/spellcasting/spells/power_word_kill.md) · power_word_kill
+- EN [Power Word Stun](upstream/docs/spellcasting/spells/power_word_stun.md) · power_word_stun
+- EN [Prayer of Healing](upstream/docs/spellcasting/spells/prayer_of_healing.md) · prayer_of_healing
+- EN [Prestidigitation](upstream/docs/spellcasting/spells/prestidigitation.md) · prestidigitation
+- EN [Prismatic Spray](upstream/docs/spellcasting/spells/prismatic_spray.md) · prismatic_spray
+- EN [Prismatic Wall](upstream/docs/spellcasting/spells/prismatic_wall.md) · prismatic_wall
+- EN [Private Sanctum](upstream/docs/spellcasting/spells/private_sanctum.md) · private_sanctum
+- EN [Produce Flame](upstream/docs/spellcasting/spells/produce_flame.md) · produce_flame
+- EN [Programmed Illusion](upstream/docs/spellcasting/spells/programmed_illusion.md) · programmed_illusion
+- EN [Project Image](upstream/docs/spellcasting/spells/project_image.md) · project_image
+- EN [Protection from Energy](upstream/docs/spellcasting/spells/protection_from_energy.md) · protection_from_energy
+- EN [Protection from Evil and Good](upstream/docs/spellcasting/spells/protection_from_evil_and_good.md) · protection_from_evil_and_good
+- EN [Protection from Poison](upstream/docs/spellcasting/spells/protection_from_poison.md) · protection_from_poison
+- EN [Purify Food and Drink](upstream/docs/spellcasting/spells/purify_food_and_drink.md) · purify_food_and_drink
+- EN [Raise Dead](upstream/docs/spellcasting/spells/raise_dead.md) · raise_dead
+- EN [Ray of Enfeeblement](upstream/docs/spellcasting/spells/ray_of_enfeeblement.md) · ray_of_enfeeblement
+- EN [Ray of Frost](upstream/docs/spellcasting/spells/ray_of_frost.md) · ray_of_frost
+- EN [Regenerate](upstream/docs/spellcasting/spells/regenerate.md) · regenerate
+- EN [Reincarnate](upstream/docs/spellcasting/spells/reincarnate.md) · reincarnate
+- EN [Remove Curse](upstream/docs/spellcasting/spells/remove_curse.md) · remove_curse
+- EN [Resilient Sphere](upstream/docs/spellcasting/spells/resilient_sphere.md) · resilient_sphere
+- EN [Resistance](upstream/docs/spellcasting/spells/resistance.md) · resistance
+- EN [Resurrection](upstream/docs/spellcasting/spells/resurrection.md) · resurrection
+- EN [Reverse Gravity](upstream/docs/spellcasting/spells/reverse_gravity.md) · reverse_gravity
+- EN [Revivify](upstream/docs/spellcasting/spells/revivify.md) · revivify
+- EN [Rope Trick](upstream/docs/spellcasting/spells/rope_trick.md) · rope_trick
+- EN [Sacred Flame](upstream/docs/spellcasting/spells/sacred_flame.md) · sacred_flame
+- EN [Sanctuary](upstream/docs/spellcasting/spells/sanctuary.md) · sanctuary
+- EN [Scorching Ray](upstream/docs/spellcasting/spells/scorching_ray.md) · scorching_ray
+- EN [Scrying](upstream/docs/spellcasting/spells/scrying.md) · scrying
+- EN [Secret Chest](upstream/docs/spellcasting/spells/secret_chest.md) · secret_chest
+- EN [See Invisibility](upstream/docs/spellcasting/spells/see_invisibility.md) · see_invisibility
+- EN [Seeming](upstream/docs/spellcasting/spells/seeming.md) · seeming
+- EN [Sending](upstream/docs/spellcasting/spells/sending.md) · sending
+- EN [Sequester](upstream/docs/spellcasting/spells/sequester.md) · sequester
+- EN [Shapechange](upstream/docs/spellcasting/spells/shapechange.md) · shapechange
+- EN [Shatter](upstream/docs/spellcasting/spells/shatter.md) · shatter
+- EN [Shield](upstream/docs/spellcasting/spells/shield.md) · shield
+- EN [Shield of Faith](upstream/docs/spellcasting/spells/shield_of_faith.md) · shield_of_faith
+- EN [Shillelagh](upstream/docs/spellcasting/spells/shillelagh.md) · shillelagh
+- EN [Shocking Grasp](upstream/docs/spellcasting/spells/shocking_grasp.md) · shocking_grasp
+- EN [Silence](upstream/docs/spellcasting/spells/silence.md) · silence
+- EN [Silent Image](upstream/docs/spellcasting/spells/silent_image.md) · silent_image
+- EN [Simulacrum](upstream/docs/spellcasting/spells/simulacrum.md) · simulacrum
+- EN [Sleep](upstream/docs/spellcasting/spells/sleep.md) · sleep
+- EN [Sleet Storm](upstream/docs/spellcasting/spells/sleet_storm.md) · sleet_storm
+- EN [Slow](upstream/docs/spellcasting/spells/slow.md) · slow
+- EN [Spare the Dying](upstream/docs/spellcasting/spells/spare_the_dying.md) · spare_the_dying
+- EN [Speak with Animals](upstream/docs/spellcasting/spells/speak_with_animals.md) · speak_with_animals
+- EN [Speak with Dead](upstream/docs/spellcasting/spells/speak_with_dead.md) · speak_with_dead
+- EN [Speak with Plants](upstream/docs/spellcasting/spells/speak_with_plants.md) · speak_with_plants
+- EN [Spider Climb](upstream/docs/spellcasting/spells/spider_climb.md) · spider_climb
+- EN [Spike Growth](upstream/docs/spellcasting/spells/spike_growth.md) · spike_growth
+- EN [Spirit Guardians](upstream/docs/spellcasting/spells/spirit_guardians.md) · spirit_guardians
+- EN [Spiritual Weapon](upstream/docs/spellcasting/spells/spiritual_weapon.md) · spiritual_weapon
+- EN [Stinking Cloud](upstream/docs/spellcasting/spells/stinking_cloud.md) · stinking_cloud
+- EN [Stone Shape](upstream/docs/spellcasting/spells/stone_shape.md) · stone_shape
+- EN [Stoneskin](upstream/docs/spellcasting/spells/stoneskin.md) · stoneskin
+- EN [Storm of Vengeance](upstream/docs/spellcasting/spells/storm_of_vengeance.md) · storm_of_vengeance
+- EN [Suggestion](upstream/docs/spellcasting/spells/suggestion.md) · suggestion
+- EN [Sunbeam](upstream/docs/spellcasting/spells/sunbeam.md) · sunbeam
+- EN [Sunburst](upstream/docs/spellcasting/spells/sunburst.md) · sunburst
+- EN [Symbol](upstream/docs/spellcasting/spells/symbol.md) · symbol
+- EN [Telekinesis](upstream/docs/spellcasting/spells/telekinesis.md) · telekinesis
+- EN [Telepathic Bond](upstream/docs/spellcasting/spells/telepathic_bond.md) · telepathic_bond
+- EN [Teleport](upstream/docs/spellcasting/spells/teleport.md) · teleport
+- EN [Teleportation Circle](upstream/docs/spellcasting/spells/teleportation_circle.md) · teleportation_circle
+- EN [Thaumaturgy](upstream/docs/spellcasting/spells/thaumaturgy.md) · thaumaturgy
+- EN [Thunderwave](upstream/docs/spellcasting/spells/thunderwave.md) · thunderwave
+- EN [Time Stop](upstream/docs/spellcasting/spells/time_stop.md) · time_stop
+- EN [Tiny Hut](upstream/docs/spellcasting/spells/tiny_hut.md) · tiny_hut
+- EN [Tongues](upstream/docs/spellcasting/spells/tongues.md) · tongues
+- EN [Transport via Plants](upstream/docs/spellcasting/spells/transport_via_plants.md) · transport_via_plants
+- EN [Tree Stride](upstream/docs/spellcasting/spells/tree_stride.md) · tree_stride
+- EN [True Polymorph](upstream/docs/spellcasting/spells/true_polymorph.md) · true_polymorph
+- EN [True Resurrection](upstream/docs/spellcasting/spells/true_resurrection.md) · true_resurrection
+- EN [True Seeing](upstream/docs/spellcasting/spells/true_seeing.md) · true_seeing
+- EN [True Strike](upstream/docs/spellcasting/spells/true_strike.md) · true_strike
+- EN [Unseen Servant](upstream/docs/spellcasting/spells/unseen_servant.md) · unseen_servant
+- EN [Vampiric Touch](upstream/docs/spellcasting/spells/vampiric_touch.md) · vampiric_touch
+- EN [Vicious Mockery](upstream/docs/spellcasting/spells/vicious_mockery.md) · vicious_mockery
+- EN [Wall of Fire](upstream/docs/spellcasting/spells/wall_of_fire.md) · wall_of_fire
+- EN [Wall of Force](upstream/docs/spellcasting/spells/wall_of_force.md) · wall_of_force
+- EN [Wall of Ice](upstream/docs/spellcasting/spells/wall_of_ice.md) · wall_of_ice
+- EN [Wall of Stone](upstream/docs/spellcasting/spells/wall_of_stone.md) · wall_of_stone
+- EN [Wall of Thorns](upstream/docs/spellcasting/spells/wall_of_thorns.md) · wall_of_thorns
+- EN [Warding Bond](upstream/docs/spellcasting/spells/warding_bond.md) · warding_bond
+- EN [Water Breathing](upstream/docs/spellcasting/spells/water_breathing.md) · water_breathing
+- EN [Water Walk](upstream/docs/spellcasting/spells/water_walk.md) · water_walk
+- EN [Web](upstream/docs/spellcasting/spells/web.md) · web
+- EN [Weird](upstream/docs/spellcasting/spells/weird.md) · weird
+- EN [Wind Walk](upstream/docs/spellcasting/spells/wind_walk.md) · wind_walk
+- EN [Wind Wall](upstream/docs/spellcasting/spells/wind_wall.md) · wind_wall
+- EN [Wish](upstream/docs/spellcasting/spells/wish.md) · wish
+- EN [Word of Recall](upstream/docs/spellcasting/spells/word_of_recall.md) · word_of_recall
+- EN [Zone of Truth](upstream/docs/spellcasting/spells/zone_of_truth.md) · zone_of_truth
+
+## Магические предметы
+
+- EN [Adamantine Armor](upstream/docs/gamemaster_rules/magic_items/adamantine_armor.md) · adamantine_armor
+- EN [Ammunition, +1, +2, or +3](upstream/docs/gamemaster_rules/magic_items/ammunition_1_2_or_3.md) · ammunition_1_2_or_3
+- EN [Amulet of Health](upstream/docs/gamemaster_rules/magic_items/amulet_of_health.md) · amulet_of_health
+- EN [Amulet of Proof against Detection and Location](upstream/docs/gamemaster_rules/magic_items/amulet_of_proof_against_detection_and_location.md) · amulet_of_proof_against_detection_and_location
+- EN [Amulet of the Planes](upstream/docs/gamemaster_rules/magic_items/amulet_of_the_planes.md) · amulet_of_the_planes
+- EN [Animated Shield](upstream/docs/gamemaster_rules/magic_items/animated_shield.md) · animated_shield
+- EN [Apparatus of the Crab](upstream/docs/gamemaster_rules/magic_items/apparatus_of_the_crab.md) · apparatus_of_the_crab
+- EN [Armor, +1, +2, or +3](upstream/docs/gamemaster_rules/magic_items/armor_1_2_or_3.md) · armor_1_2_or_3
+- EN [Armor of Invulnerability](upstream/docs/gamemaster_rules/magic_items/armor_of_invulnerability.md) · armor_of_invulnerability
+- EN [Armor of Resistance](upstream/docs/gamemaster_rules/magic_items/armor_of_resistance.md) · armor_of_resistance
+- EN [Armor of Vulnerability](upstream/docs/gamemaster_rules/magic_items/armor_of_vulnerability.md) · armor_of_vulnerability
+- EN [Arrow-Catching Shield](upstream/docs/gamemaster_rules/magic_items/arrow_catching_shield.md) · arrow_catching_shield
+- EN [Arrow of Slaying](upstream/docs/gamemaster_rules/magic_items/arrow_of_slaying.md) · arrow_of_slaying
+- EN [Bag of Beans](upstream/docs/gamemaster_rules/magic_items/bag_of_beans.md) · bag_of_beans
+- EN [Bag of Devouring](upstream/docs/gamemaster_rules/magic_items/bag_of_devouring.md) · bag_of_devouring
+- EN [Bag of Holding](upstream/docs/gamemaster_rules/magic_items/bag_of_holding.md) · bag_of_holding
+- EN [Bag of Tricks](upstream/docs/gamemaster_rules/magic_items/bag_of_tricks.md) · bag_of_tricks
+- EN [Bead of Force](upstream/docs/gamemaster_rules/magic_items/bead_of_force.md) · bead_of_force
+- EN [Belt of Dwarvenkind](upstream/docs/gamemaster_rules/magic_items/belt_of_dwarvenkind.md) · belt_of_dwarvenkind
+- EN [Belt of Giant Strength](upstream/docs/gamemaster_rules/magic_items/belt_of_giant_strength.md) · belt_of_giant_strength
+- EN [Berserker Axe](upstream/docs/gamemaster_rules/magic_items/berserker_axe.md) · berserker_axe
+- EN [Boots of Elvenkind](upstream/docs/gamemaster_rules/magic_items/boots_of_elvenkind.md) · boots_of_elvenkind
+- EN [Boots of Levitation](upstream/docs/gamemaster_rules/magic_items/boots_of_levitation.md) · boots_of_levitation
+- EN [Boots of Speed](upstream/docs/gamemaster_rules/magic_items/boots_of_speed.md) · boots_of_speed
+- EN [Boots of Striding and Springing](upstream/docs/gamemaster_rules/magic_items/boots_of_striding_and_springing.md) · boots_of_striding_and_springing
+- EN [Boots of the Winterlands](upstream/docs/gamemaster_rules/magic_items/boots_of_the_winterlands.md) · boots_of_the_winterlands
+- EN [Bowl of Commanding Water Elementals](upstream/docs/gamemaster_rules/magic_items/bowl_of_command_water_elementals.md) · bowl_of_command_water_elementals
+- EN [Bracers of Archery](upstream/docs/gamemaster_rules/magic_items/bracers_of_archery.md) · bracers_of_archery
+- EN [Bracers of Defense](upstream/docs/gamemaster_rules/magic_items/bracers_of_defense.md) · bracers_of_defense
+- EN [Brazier of Commanding Fire Elementals](upstream/docs/gamemaster_rules/magic_items/brazier_of_commanding_fire_elementals.md) · brazier_of_commanding_fire_elementals
+- EN [Brooch of Shielding](upstream/docs/gamemaster_rules/magic_items/brooch_of_shielding.md) · brooch_of_shielding
+- EN [Broom of Flying](upstream/docs/gamemaster_rules/magic_items/broom_of_flying.md) · broom_of_flying
+- EN [Candle of Invocation](upstream/docs/gamemaster_rules/magic_items/candle_of_invocation.md) · candle_of_invocation
+- EN [Cape of the Mountebank](upstream/docs/gamemaster_rules/magic_items/cape_of_the_mountebank.md) · cape_of_the_mountebank
+- EN [Carpet of Flying](upstream/docs/gamemaster_rules/magic_items/carpet_of_flying.md) · carpet_of_flying
+- EN [Censer of Controlling Air Elementals](upstream/docs/gamemaster_rules/magic_items/censer_of_controlling_air_elementals.md) · censer_of_controlling_air_elementals
+- EN [Chime of Opening](upstream/docs/gamemaster_rules/magic_items/chime_of_opening.md) · chime_of_opening
+- EN [Circlet of Blasting](upstream/docs/gamemaster_rules/magic_items/circlet_of_blasting.md) · circlet_of_blasting
+- EN [Cloak of Arachnida](upstream/docs/gamemaster_rules/magic_items/cloak_of_arachnida.md) · cloak_of_arachnida
+- EN [Cloak of Displacement](upstream/docs/gamemaster_rules/magic_items/cloak_of_displacement.md) · cloak_of_displacement
+- EN [Cloak of Elvenkind](upstream/docs/gamemaster_rules/magic_items/cloak_of_elvenkind.md) · cloak_of_elvenkind
+- EN [Cloak of Protection](upstream/docs/gamemaster_rules/magic_items/cloak_of_protection.md) · cloak_of_protection
+- EN [Cloak of the Bat](upstream/docs/gamemaster_rules/magic_items/cloak_of_the_bat.md) · cloak_of_the_bat
+- EN [Cloak of the Manta Ray](upstream/docs/gamemaster_rules/magic_items/cloak_of_the_manta_ray.md) · cloak_of_the_manta_ray
+- EN [Crystal Ball](upstream/docs/gamemaster_rules/magic_items/crystal_ball.md) · crystal_ball
+- EN [Cube of Force](upstream/docs/gamemaster_rules/magic_items/cube_of_force.md) · cube_of_force
+- EN [Cubic Gate](upstream/docs/gamemaster_rules/magic_items/cubic_gate.md) · cubic_gate
+- EN [Dagger of Venom](upstream/docs/gamemaster_rules/magic_items/dagger_of_venom.md) · dagger_of_venom
+- EN [Dancing Sword](upstream/docs/gamemaster_rules/magic_items/dancing_sword.md) · dancing_sword
+- EN [Decanter of Endless Water](upstream/docs/gamemaster_rules/magic_items/decanter_of_endless_water.md) · decanter_of_endless_water
+- EN [Deck of Illusions](upstream/docs/gamemaster_rules/magic_items/deck_of_illusions.md) · deck_of_illusions
+- EN [Deck of Many Things](upstream/docs/gamemaster_rules/magic_items/deck_of_many_things.md) · deck_of_many_things
+- EN [Defender](upstream/docs/gamemaster_rules/magic_items/defender.md) · defender
+- EN [Demon Armor](upstream/docs/gamemaster_rules/magic_items/demon_armor.md) · demon_armor
+- EN [Dimensional Shackles](upstream/docs/gamemaster_rules/magic_items/dimensional_shackles.md) · dimensional_shackles
+- EN [Dragon Scale Mail](upstream/docs/gamemaster_rules/magic_items/dragon_scale_mail.md) · dragon_scale_mail
+- EN [Dragon Slayer](upstream/docs/gamemaster_rules/magic_items/dragon_slayer.md) · dragon_slayer
+- EN [Dust of Disappearance](upstream/docs/gamemaster_rules/magic_items/dust_of_disappearance.md) · dust_of_disappearance
+- EN [Dust of Dryness](upstream/docs/gamemaster_rules/magic_items/dust_of_dryness.md) · dust_of_dryness
+- EN [Dust of Sneezing and Choking](upstream/docs/gamemaster_rules/magic_items/dust_of_sneezing_and_choking.md) · dust_of_sneezing_and_choking
+- EN [Dwarven Plate](upstream/docs/gamemaster_rules/magic_items/dwarven_plate.md) · dwarven_plate
+- EN [Dwarven Thrower](upstream/docs/gamemaster_rules/magic_items/dwarven_thrower.md) · dwarven_thrower
+- EN [Efficient Quiver](upstream/docs/gamemaster_rules/magic_items/efficient_quiver.md) · efficient_quiver
+- EN [Efreeti Bottle](upstream/docs/gamemaster_rules/magic_items/efreeti_bottle.md) · efreeti_bottle
+- EN [Elemental Gem](upstream/docs/gamemaster_rules/magic_items/elemental_gem.md) · elemental_gem
+- EN [Elven Chain](upstream/docs/gamemaster_rules/magic_items/elven_chain.md) · elven_chain
+- EN [Eversmoking Bottle](upstream/docs/gamemaster_rules/magic_items/eversmoking_bottle.md) · eversmoking_bottle
+- EN [Eyes of Charming](upstream/docs/gamemaster_rules/magic_items/eyes_of_charming.md) · eyes_of_charming
+- EN [Eyes of Minute Seeing](upstream/docs/gamemaster_rules/magic_items/eyes_of_minute_seeing.md) · eyes_of_minute_seeing
+- EN [Eyes of the Eagle](upstream/docs/gamemaster_rules/magic_items/eyes_of_the_eagle.md) · eyes_of_the_eagle
+- EN [Feather Token](upstream/docs/gamemaster_rules/magic_items/feather_token.md) · feather_token
+- EN [Figurine of Wondrous Power](upstream/docs/gamemaster_rules/magic_items/figurine_of_wondrous_power.md) · figurine_of_wondrous_power
+- EN [Flame Tongue](upstream/docs/gamemaster_rules/magic_items/flame_tongue.md) · flame_tongue
+- EN [Folding Boat](upstream/docs/gamemaster_rules/magic_items/folding_boat.md) · folding_boat
+- EN [Frost Brand](upstream/docs/gamemaster_rules/magic_items/frost_brand.md) · frost_brand
+- EN [Gauntlets of Ogre Power](upstream/docs/gamemaster_rules/magic_items/gauntlets_of_ogre_power.md) · gauntlets_of_ogre_power
+- EN [Gem of Brightness](upstream/docs/gamemaster_rules/magic_items/gem_of_brightness.md) · gem_of_brightness
+- EN [Gem of Seeing](upstream/docs/gamemaster_rules/magic_items/gem_of_seeing.md) · gem_of_seeing
+- EN [Giant Slayer](upstream/docs/gamemaster_rules/magic_items/giant_slayer.md) · giant_slayer
+- EN [Glamoured Studded Leather](upstream/docs/gamemaster_rules/magic_items/glamoured_studded_leather.md) · glamoured_studded_leather
+- EN [Gloves of Missile Snaring](upstream/docs/gamemaster_rules/magic_items/gloves_of_missile_snaring.md) · gloves_of_missile_snaring
+- EN [Gloves of Swimming and Climbing](upstream/docs/gamemaster_rules/magic_items/gloves_of_swimming_and_climbing.md) · gloves_of_swimming_and_climbing
+- EN [Goggles of Night](upstream/docs/gamemaster_rules/magic_items/goggles_of_night.md) · goggles_of_night
+- EN [Hammer of Thunderbolts](upstream/docs/gamemaster_rules/magic_items/hammer_of_thunderbolts.md) · hammer_of_thunderbolts
+- EN [Handy Haversack](upstream/docs/gamemaster_rules/magic_items/handy_haversack.md) · handy_haversack
+- EN [Hat of Disguise](upstream/docs/gamemaster_rules/magic_items/hat_of_disguise.md) · hat_of_disguise
+- EN [Headband of Intellect](upstream/docs/gamemaster_rules/magic_items/headband_of_intellect.md) · headband_of_intellect
+- EN [Helm of Brilliance](upstream/docs/gamemaster_rules/magic_items/helm_of_brilliance.md) · helm_of_brilliance
+- EN [Helm of Comprehending Languages](upstream/docs/gamemaster_rules/magic_items/helm_of_comprehending_languages.md) · helm_of_comprehending_languages
+- EN [Helm of Telepathy](upstream/docs/gamemaster_rules/magic_items/helm_of_telepathy.md) · helm_of_telepathy
+- EN [Helm of Teleportation](upstream/docs/gamemaster_rules/magic_items/helm_of_teleportation.md) · helm_of_teleportation
+- EN [Holy Avenger](upstream/docs/gamemaster_rules/magic_items/holy_avenger.md) · holy_avenger
+- EN [Horn of Blasting](upstream/docs/gamemaster_rules/magic_items/horn_of_blasting.md) · horn_of_blasting
+- EN [Horn of Valhalla](upstream/docs/gamemaster_rules/magic_items/horn_of_valhalla.md) · horn_of_valhalla
+- EN [Horseshoes of a Zephyr](upstream/docs/gamemaster_rules/magic_items/horseshoes_of_a_zephyr.md) · horseshoes_of_a_zephyr
+- EN [Horseshoes of Speed](upstream/docs/gamemaster_rules/magic_items/horseshoes_of_speed.md) · horseshoes_of_speed
+- EN [Immovable Rod](upstream/docs/gamemaster_rules/magic_items/immovable_rod.md) · immovable_rod
+- EN [Magic Items](upstream/docs/gamemaster_rules/magic_items/index.md) · index
+- EN [Instant Fortress](upstream/docs/gamemaster_rules/magic_items/instant_fortress.md) · instant_fortress
+- EN [Ioun Stone](upstream/docs/gamemaster_rules/magic_items/ioun_stone.md) · ioun_stone
+- EN [Iron Bands of Binding](upstream/docs/gamemaster_rules/magic_items/iron_bands_of_binding.md) · iron_bands_of_binding
+- EN [Iron Flask](upstream/docs/gamemaster_rules/magic_items/iron_flask.md) · iron_flask
+- EN [Javelin of Lightning](upstream/docs/gamemaster_rules/magic_items/javelin_of_lightning.md) · javelin_of_lightning
+- EN [Lantern of Revealing](upstream/docs/gamemaster_rules/magic_items/lantern_of_revealing.md) · lantern_of_revealing
+- EN [Luck Blade](upstream/docs/gamemaster_rules/magic_items/luck_blade.md) · luck_blade
+- EN [Mace of Disruption](upstream/docs/gamemaster_rules/magic_items/mace_of_disruption.md) · mace_of_disruption
+- EN [Mace of Smiting](upstream/docs/gamemaster_rules/magic_items/mace_of_smiting.md) · mace_of_smiting
+- EN [Mace of Terror](upstream/docs/gamemaster_rules/magic_items/mace_of_terror.md) · mace_of_terror
+- EN [Mantle of Spell Resistance](upstream/docs/gamemaster_rules/magic_items/mantle_of_spell_resistance.md) · mantle_of_spell_resistance
+- EN [Manual of Bodily Health](upstream/docs/gamemaster_rules/magic_items/manual_of_bodily_health.md) · manual_of_bodily_health
+- EN [Manual of Gainful Exercise](upstream/docs/gamemaster_rules/magic_items/manual_of_gainful_exercise.md) · manual_of_gainful_exercise
+- EN [Manual of Golems](upstream/docs/gamemaster_rules/magic_items/manual_of_golems.md) · manual_of_golems
+- EN [Manual of Quickness of Action](upstream/docs/gamemaster_rules/magic_items/manual_of_quickness_of_action.md) · manual_of_quickness_of_action
+- EN [Marvelous Pigments](upstream/docs/gamemaster_rules/magic_items/marvelous_pigments.md) · marvelous_pigments
+- EN [Medallion of Thoughts](upstream/docs/gamemaster_rules/magic_items/medallion_of_thoughts.md) · medallion_of_thoughts
+- EN [Mirror of Life Trapping](upstream/docs/gamemaster_rules/magic_items/mirror_of_life_trapping.md) · mirror_of_life_trapping
+- EN [Mithral Armor](upstream/docs/gamemaster_rules/magic_items/mithral_armor.md) · mithral_armor
+- EN [Necklace of Adaptation](upstream/docs/gamemaster_rules/magic_items/necklace_of_adaption.md) · necklace_of_adaption
+- EN [Necklace of Fireballs](upstream/docs/gamemaster_rules/magic_items/necklace_of_fireballs.md) · necklace_of_fireballs
+- EN [Necklace of Prayer Beads](upstream/docs/gamemaster_rules/magic_items/necklace_of_prayer_beads.md) · necklace_of_prayer_beads
+- EN [Nine Lives Stealer](upstream/docs/gamemaster_rules/magic_items/nine_lives_stealer.md) · nine_lives_stealer
+- EN [Oathbow](upstream/docs/gamemaster_rules/magic_items/oathbow.md) · oathbow
+- EN [Oil of Etherealness](upstream/docs/gamemaster_rules/magic_items/oil_of_etherealness.md) · oil_of_etherealness
+- EN [Oil of Sharpness](upstream/docs/gamemaster_rules/magic_items/oil_of_sharpness.md) · oil_of_sharpness
+- EN [Oil of Slipperiness](upstream/docs/gamemaster_rules/magic_items/oil_of_slipperiness.md) · oil_of_slipperiness
+- EN [Orb of Dragonkind](upstream/docs/gamemaster_rules/magic_items/orb_of_dragonkind.md) · orb_of_dragonkind
+- EN [Pearl of Power](upstream/docs/gamemaster_rules/magic_items/pearl_of_power.md) · pearl_of_power
+- EN [Periapt of Health](upstream/docs/gamemaster_rules/magic_items/periapt_of_health.md) · periapt_of_health
+- EN [Periapt of Proof against Poison](upstream/docs/gamemaster_rules/magic_items/periapt_of_proof_against_poison.md) · periapt_of_proof_against_poison
+- EN [Periapt of Wound Closure](upstream/docs/gamemaster_rules/magic_items/periapt_of_wound_closure.md) · periapt_of_wound_closure
+- EN [Philter of Love](upstream/docs/gamemaster_rules/magic_items/philter_of_love.md) · philter_of_love
+- EN [Pipes of Haunting](upstream/docs/gamemaster_rules/magic_items/pipes_of_haunting.md) · pipes_of_haunting
+- EN [Pipes of the Sewers](upstream/docs/gamemaster_rules/magic_items/pipes_of_the_sewers.md) · pipes_of_the_sewers
+- EN [Plate Armor of Etherealness](upstream/docs/gamemaster_rules/magic_items/plate_armor_of_etherealness.md) · plate_armor_of_etherealness
+- EN [Portable Hole](upstream/docs/gamemaster_rules/magic_items/portable_hole.md) · portable_hole
+- EN [Potion of Animal Friendship](upstream/docs/gamemaster_rules/magic_items/potion_of_animal_friendship.md) · potion_of_animal_friendship
+- EN [Potion of Clairvoyance](upstream/docs/gamemaster_rules/magic_items/potion_of_clairvoyance.md) · potion_of_clairvoyance
+- EN [Potion of Climbing](upstream/docs/gamemaster_rules/magic_items/potion_of_climbing.md) · potion_of_climbing
+- EN [Potion of Diminution](upstream/docs/gamemaster_rules/magic_items/potion_of_diminution.md) · potion_of_diminution
+- EN [Potion of Flying](upstream/docs/gamemaster_rules/magic_items/potion_of_flying.md) · potion_of_flying
+- EN [Potion of Gaseous Form](upstream/docs/gamemaster_rules/magic_items/potion_of_gaseous_form.md) · potion_of_gaseous_form
+- EN [Potion of Giant Strength](upstream/docs/gamemaster_rules/magic_items/potion_of_giant_strength.md) · potion_of_giant_strength
+- EN [Potion of Growth](upstream/docs/gamemaster_rules/magic_items/potion_of_growth.md) · potion_of_growth
+- EN [Potion of Healing](upstream/docs/gamemaster_rules/magic_items/potion_of_healing.md) · potion_of_healing
+- EN [Potion of Heroism](upstream/docs/gamemaster_rules/magic_items/potion_of_heroism.md) · potion_of_heroism
+- EN [Potion of Invisibility](upstream/docs/gamemaster_rules/magic_items/potion_of_invisibility.md) · potion_of_invisibility
+- EN [Potion of Mind Reading](upstream/docs/gamemaster_rules/magic_items/potion_of_mind_reading.md) · potion_of_mind_reading
+- EN [Potion of Poison](upstream/docs/gamemaster_rules/magic_items/potion_of_poison.md) · potion_of_poison
+- EN [Potion of Resistance](upstream/docs/gamemaster_rules/magic_items/potion_of_resistance.md) · potion_of_resistance
+- EN [Potion of Speed](upstream/docs/gamemaster_rules/magic_items/potion_of_speed.md) · potion_of_speed
+- EN [Potion of Water Breathing](upstream/docs/gamemaster_rules/magic_items/potion_of_water_breathing.md) · potion_of_water_breathing
+- EN [Restorative Ointment](upstream/docs/gamemaster_rules/magic_items/restorative_ointment.md) · restorative_ointment
+- EN [Ring of Animal Influence](upstream/docs/gamemaster_rules/magic_items/ring_of_animal_influence.md) · ring_of_animal_influence
+- EN [Ring of Djinni Summoning](upstream/docs/gamemaster_rules/magic_items/ring_of_djinni.md) · ring_of_djinni
+- EN [Ring of Elemental Command](upstream/docs/gamemaster_rules/magic_items/ring_of_elemental_command.md) · ring_of_elemental_command
+- EN [Ring of Evasion](upstream/docs/gamemaster_rules/magic_items/ring_of_evasion.md) · ring_of_evasion
+- EN [Ring of Feather Falling](upstream/docs/gamemaster_rules/magic_items/ring_of_feather_falling.md) · ring_of_feather_falling
+- EN [Ring of Free Action](upstream/docs/gamemaster_rules/magic_items/ring_of_free_action.md) · ring_of_free_action
+- EN [Ring of Invisibility](upstream/docs/gamemaster_rules/magic_items/ring_of_invisibility.md) · ring_of_invisibility
+- EN [Ring of Jumping](upstream/docs/gamemaster_rules/magic_items/ring_of_jumping.md) · ring_of_jumping
+- EN [Ring of Mind Shielding](upstream/docs/gamemaster_rules/magic_items/ring_of_mind_shielding.md) · ring_of_mind_shielding
+- EN [Ring of Protection](upstream/docs/gamemaster_rules/magic_items/ring_of_protection.md) · ring_of_protection
+- EN [Ring of Regeneration](upstream/docs/gamemaster_rules/magic_items/ring_of_regeneration.md) · ring_of_regeneration
+- EN [Ring of Resistance](upstream/docs/gamemaster_rules/magic_items/ring_of_resistance.md) · ring_of_resistance
+- EN [Ring of Shooting Stars](upstream/docs/gamemaster_rules/magic_items/ring_of_shooting_stars.md) · ring_of_shooting_stars
+- EN [Ring of Spell Storing](upstream/docs/gamemaster_rules/magic_items/ring_of_spell_storing.md) · ring_of_spell_storing
+- EN [Ring of Spell Turning](upstream/docs/gamemaster_rules/magic_items/ring_of_spell_turning.md) · ring_of_spell_turning
+- EN [Ring of Swimming](upstream/docs/gamemaster_rules/magic_items/ring_of_swimming.md) · ring_of_swimming
+- EN [Ring of Telekinesis](upstream/docs/gamemaster_rules/magic_items/ring_of_telekinesis.md) · ring_of_telekinesis
+- EN [Ring of the Ram](upstream/docs/gamemaster_rules/magic_items/ring_of_the_ram.md) · ring_of_the_ram
+- EN [Ring of Three Wishes](upstream/docs/gamemaster_rules/magic_items/ring_of_three_wishes.md) · ring_of_three_wishes
+- EN [Ring of Warmth](upstream/docs/gamemaster_rules/magic_items/ring_of_warmth.md) · ring_of_warmth
+- EN [Ring of Water Walking](upstream/docs/gamemaster_rules/magic_items/ring_of_water_walking.md) · ring_of_water_walking
+- EN [Ring of X-ray Vision](upstream/docs/gamemaster_rules/magic_items/ring_of_x_ray_vision.md) · ring_of_x_ray_vision
+- EN [Robe of Eyes](upstream/docs/gamemaster_rules/magic_items/robe_of_eyes.md) · robe_of_eyes
+- EN [Robe of Scintillating Colors](upstream/docs/gamemaster_rules/magic_items/robe_of_scintillating_colors.md) · robe_of_scintillating_colors
+- EN [Robe of Stars](upstream/docs/gamemaster_rules/magic_items/robe_of_stars.md) · robe_of_stars
+- EN [Robe of the Archmagi](upstream/docs/gamemaster_rules/magic_items/robe_of_the_archmagi.md) · robe_of_the_archmagi
+- EN [Robe of Useful Items](upstream/docs/gamemaster_rules/magic_items/robe_of_useful_items.md) · robe_of_useful_items
+- EN [Rod of Absorption](upstream/docs/gamemaster_rules/magic_items/rod_of_absorption.md) · rod_of_absorption
+- EN [Rod of Alertness](upstream/docs/gamemaster_rules/magic_items/rod_of_alertness.md) · rod_of_alertness
+- EN [Rod of Lordly Might](upstream/docs/gamemaster_rules/magic_items/rod_of_lordly_might.md) · rod_of_lordly_might
+- EN [Rod of Rulership](upstream/docs/gamemaster_rules/magic_items/rod_of_rulership.md) · rod_of_rulership
+- EN [Rod of Security](upstream/docs/gamemaster_rules/magic_items/rod_of_security.md) · rod_of_security
+- EN [Rope of Climbing](upstream/docs/gamemaster_rules/magic_items/rope_of_climbing.md) · rope_of_climbing
+- EN [Rope of Entanglement](upstream/docs/gamemaster_rules/magic_items/rope_of_entanglement.md) · rope_of_entanglement
+- EN [Scarab of Protection](upstream/docs/gamemaster_rules/magic_items/scarab_of_protection.md) · scarab_of_protection
+- EN [Scimitar of Speed](upstream/docs/gamemaster_rules/magic_items/scimitar_of_speed.md) · scimitar_of_speed
+- EN [Shield, +1, +2, or +3](upstream/docs/gamemaster_rules/magic_items/shield_1_2_or_3.md) · shield_1_2_or_3
+- EN [Shield of Missile Attraction](upstream/docs/gamemaster_rules/magic_items/shield_of_missile_attraction.md) · shield_of_missile_attraction
+- EN [Slippers of Spider Climbing](upstream/docs/gamemaster_rules/magic_items/slippers_of_spider_climbing.md) · slippers_of_spider_climbing
+- EN [Sovereign Glue](upstream/docs/gamemaster_rules/magic_items/sovereign_glue.md) · sovereign_glue
+- EN [Spell Scroll](upstream/docs/gamemaster_rules/magic_items/spell_scroll.md) · spell_scroll
+- EN [Spellguard Shield](upstream/docs/gamemaster_rules/magic_items/spellguard_shield.md) · spellguard_shield
+- EN [Sphere of Annihilation](upstream/docs/gamemaster_rules/magic_items/sphere_of_annihilation.md) · sphere_of_annihilation
+- EN [Staff of Charming](upstream/docs/gamemaster_rules/magic_items/staff_of_charming.md) · staff_of_charming
+- EN [Staff of Fire](upstream/docs/gamemaster_rules/magic_items/staff_of_fire.md) · staff_of_fire
+- EN [Staff of Frost](upstream/docs/gamemaster_rules/magic_items/staff_of_frost.md) · staff_of_frost
+- EN [Staff of Healing](upstream/docs/gamemaster_rules/magic_items/staff_of_healing.md) · staff_of_healing
+- EN [Staff of Power](upstream/docs/gamemaster_rules/magic_items/staff_of_power.md) · staff_of_power
+- EN [Staff of Striking](upstream/docs/gamemaster_rules/magic_items/staff_of_striking.md) · staff_of_striking
+- EN [Staff of Swarming Insects](upstream/docs/gamemaster_rules/magic_items/staff_of_swarming_insects.md) · staff_of_swarming_insects
+- EN [Staff of the Magi](upstream/docs/gamemaster_rules/magic_items/staff_of_the_magi.md) · staff_of_the_magi
+- EN [Staff of the Python](upstream/docs/gamemaster_rules/magic_items/staff_of_the_python.md) · staff_of_the_python
+- EN [Staff of the Woodlands](upstream/docs/gamemaster_rules/magic_items/staff_of_the_woodlands.md) · staff_of_the_woodlands
+- EN [Staff of Thunder and Lightning](upstream/docs/gamemaster_rules/magic_items/staff_of_thunder_and_lightning.md) · staff_of_thunder_and_lightning
+- EN [Staff of Withering](upstream/docs/gamemaster_rules/magic_items/staff_of_withering.md) · staff_of_withering
+- EN [Stone of Controlling Earth Elementals](upstream/docs/gamemaster_rules/magic_items/stone_of_controlling_earth_elementals.md) · stone_of_controlling_earth_elementals
+- EN [Stone of Good Luck (Luckstone)](upstream/docs/gamemaster_rules/magic_items/stone_of_good_luck_luckstone.md) · stone_of_good_luck_luckstone
+- EN [Sun Blade](upstream/docs/gamemaster_rules/magic_items/sun_blade.md) · sun_blade
+- EN [Sword of Life Stealing](upstream/docs/gamemaster_rules/magic_items/sword_of_life_stealing.md) · sword_of_life_stealing
+- EN [Sword of Sharpness](upstream/docs/gamemaster_rules/magic_items/sword_of_sharpness.md) · sword_of_sharpness
+- EN [Sword of Wounding](upstream/docs/gamemaster_rules/magic_items/sword_of_wounding.md) · sword_of_wounding
+- EN [Talisman of Pure Good](upstream/docs/gamemaster_rules/magic_items/talisman_of_pure_good.md) · talisman_of_pure_good
+- EN [Talisman of the Sphere](upstream/docs/gamemaster_rules/magic_items/talisman_of_the_sphere.md) · talisman_of_the_sphere
+- EN [Talisman of Ultimate Evil](upstream/docs/gamemaster_rules/magic_items/talisman_of_ultimate_evil.md) · talisman_of_ultimate_evil
+- EN [Tome of Clear Thought](upstream/docs/gamemaster_rules/magic_items/tome_of_clear_thought.md) · tome_of_clear_thought
+- EN [Tome of Leadership and Influence](upstream/docs/gamemaster_rules/magic_items/tome_of_leadership_and_influence.md) · tome_of_leadership_and_influence
+- EN [Tome of Understanding](upstream/docs/gamemaster_rules/magic_items/tome_of_understanding.md) · tome_of_understanding
+- EN [Trident of Fish Command](upstream/docs/gamemaster_rules/magic_items/trident_of_fish_command.md) · trident_of_fish_command
+- EN [Universal Solvent](upstream/docs/gamemaster_rules/magic_items/universal_solvent.md) · universal_solvent
+- EN [Vicious Weapon](upstream/docs/gamemaster_rules/magic_items/vicious_weapon.md) · vicious_weapon
+- EN [Vorpal Sword](upstream/docs/gamemaster_rules/magic_items/vorpal_sword.md) · vorpal_sword
+- EN [Wand of Binding](upstream/docs/gamemaster_rules/magic_items/wand_of_binding.md) · wand_of_binding
+- EN [Wand of Enemy Detection](upstream/docs/gamemaster_rules/magic_items/wand_of_enemy_detection.md) · wand_of_enemy_detection
+- EN [Wand of Fear](upstream/docs/gamemaster_rules/magic_items/wand_of_fear.md) · wand_of_fear
+- EN [Wand of Fireballs](upstream/docs/gamemaster_rules/magic_items/wand_of_fireballs.md) · wand_of_fireballs
+- EN [Wand of Lightning Bolts](upstream/docs/gamemaster_rules/magic_items/wand_of_lightning_bolts.md) · wand_of_lightning_bolts
+- EN [Wand of Magic Detection](upstream/docs/gamemaster_rules/magic_items/wand_of_magic_detection.md) · wand_of_magic_detection
+- EN [Wand of Magic Missiles](upstream/docs/gamemaster_rules/magic_items/wand_of_magic_missiles.md) · wand_of_magic_missiles
+- EN [Wand of Paralysis](upstream/docs/gamemaster_rules/magic_items/wand_of_paralysis.md) · wand_of_paralysis
+- EN [Wand of Polymorph](upstream/docs/gamemaster_rules/magic_items/wand_of_polymorph.md) · wand_of_polymorph
+- EN [Wand of Secrets](upstream/docs/gamemaster_rules/magic_items/wand_of_secrets.md) · wand_of_secrets
+- EN [Wand of the War Mage, +1, +2, or +3](upstream/docs/gamemaster_rules/magic_items/wand_of_the_war_mage_1_2_or_3.md) · wand_of_the_war_mage_1_2_or_3
+- EN [Wand of Web](upstream/docs/gamemaster_rules/magic_items/wand_of_web.md) · wand_of_web
+- EN [Wand of Wonder](upstream/docs/gamemaster_rules/magic_items/wand_of_wonder.md) · wand_of_wonder
+- EN [Weapon, +1, +2, or +3](upstream/docs/gamemaster_rules/magic_items/weapon_1_2_or_3.md) · weapon_1_2_or_3
+- EN [Well of Many Worlds](upstream/docs/gamemaster_rules/magic_items/well_of_many_worlds.md) · well_of_many_worlds
+- EN [Wind Fan](upstream/docs/gamemaster_rules/magic_items/wind_fan.md) · wind_fan
+- EN [Winged Boots](upstream/docs/gamemaster_rules/magic_items/winged_boots.md) · winged_boots
+- EN [Wings of Flying](upstream/docs/gamemaster_rules/magic_items/wings_of_flying.md) · wings_of_flying
+
+## Отдельные карточки существ
+
+- EN [Aboleth](upstream/docs/gamemaster_rules/monsters/aboleth.md) · aboleth
+- EN [Acolyte](upstream/docs/gamemaster_rules/monsters/acolyte.md) · acolyte
+- EN [Adult Black Dragon](upstream/docs/gamemaster_rules/monsters/adult_black_dragon.md) · adult_black_dragon
+- EN [Adult Blue Dragon](upstream/docs/gamemaster_rules/monsters/adult_blue_dragon.md) · adult_blue_dragon
+- EN [Adult Brass Dragon](upstream/docs/gamemaster_rules/monsters/adult_brass_dragon.md) · adult_brass_dragon
+- EN [Adult Bronze Dragon](upstream/docs/gamemaster_rules/monsters/adult_bronze_dragon.md) · adult_bronze_dragon
+- EN [Adult Copper Dragon](upstream/docs/gamemaster_rules/monsters/adult_copper_dragon.md) · adult_copper_dragon
+- EN [Adult Gold Dragon](upstream/docs/gamemaster_rules/monsters/adult_gold_dragon.md) · adult_gold_dragon
+- EN [Adult Green Dragon](upstream/docs/gamemaster_rules/monsters/adult_green_dragon.md) · adult_green_dragon
+- EN [Adult Red Dragon](upstream/docs/gamemaster_rules/monsters/adult_red_dragon.md) · adult_red_dragon
+- EN [Adult Silver Dragon](upstream/docs/gamemaster_rules/monsters/adult_silver_dragon.md) · adult_silver_dragon
+- EN [Adult White Dragon](upstream/docs/gamemaster_rules/monsters/adult_white_dragon.md) · adult_white_dragon
+- EN [Air Elemental](upstream/docs/gamemaster_rules/monsters/air_elemental.md) · air_elemental
+- EN [Ancient Black Dragon](upstream/docs/gamemaster_rules/monsters/ancient_black_dragon.md) · ancient_black_dragon
+- EN [Ancient Blue Dragon](upstream/docs/gamemaster_rules/monsters/ancient_blue_dragon.md) · ancient_blue_dragon
+- EN [Ancient Brass Dragon](upstream/docs/gamemaster_rules/monsters/ancient_brass_dragon.md) · ancient_brass_dragon
+- EN [Ancient Bronze Dragon](upstream/docs/gamemaster_rules/monsters/ancient_bronze_dragon.md) · ancient_bronze_dragon
+- EN [Ancient Copper Dragon](upstream/docs/gamemaster_rules/monsters/ancient_copper_dragon.md) · ancient_copper_dragon
+- EN [Ancient Gold Dragon](upstream/docs/gamemaster_rules/monsters/ancient_gold_dragon.md) · ancient_gold_dragon
+- EN [Ancient Green Dragon](upstream/docs/gamemaster_rules/monsters/ancient_green_dragon.md) · ancient_green_dragon
+- EN [Ancient Red Dragon](upstream/docs/gamemaster_rules/monsters/ancient_red_dragon.md) · ancient_red_dragon
+- EN [Ancient Silver Dragon](upstream/docs/gamemaster_rules/monsters/ancient_silver_dragon.md) · ancient_silver_dragon
+- EN [Ancient White Dragon](upstream/docs/gamemaster_rules/monsters/ancient_white_dragon.md) · ancient_white_dragon
+- EN [Androsphinx](upstream/docs/gamemaster_rules/monsters/androsphinx.md) · androsphinx
+- EN [Animated Armor](upstream/docs/gamemaster_rules/monsters/animated_armor.md) · animated_armor
+- EN [Ankheg](upstream/docs/gamemaster_rules/monsters/ankheg.md) · ankheg
+- EN [Ape](upstream/docs/gamemaster_rules/monsters/ape.md) · ape
+- EN [Archmage](upstream/docs/gamemaster_rules/monsters/archmage.md) · archmage
+- EN [Assassin](upstream/docs/gamemaster_rules/monsters/assassin.md) · assassin
+- EN [Awakened Shrub](upstream/docs/gamemaster_rules/monsters/awakened_shrub.md) · awakened_shrub
+- EN [Awakened Tree](upstream/docs/gamemaster_rules/monsters/awakened_tree.md) · awakened_tree
+- EN [Axe Beak](upstream/docs/gamemaster_rules/monsters/axe_beak.md) · axe_beak
+- EN [Azer](upstream/docs/gamemaster_rules/monsters/azer.md) · azer
+- EN [Baboon](upstream/docs/gamemaster_rules/monsters/baboon.md) · baboon
+- EN [Badger](upstream/docs/gamemaster_rules/monsters/badger.md) · badger
+- EN [Balor](upstream/docs/gamemaster_rules/monsters/balor.md) · balor
+- EN [Bandit](upstream/docs/gamemaster_rules/monsters/bandit.md) · bandit
+- EN [Bandit Captain](upstream/docs/gamemaster_rules/monsters/bandit_captain.md) · bandit_captain
+- EN [Barbed Devil](upstream/docs/gamemaster_rules/monsters/barbed_devil.md) · barbed_devil
+- EN [Basilisk](upstream/docs/gamemaster_rules/monsters/basilisk.md) · basilisk
+- EN [Bat](upstream/docs/gamemaster_rules/monsters/bat.md) · bat
+- EN [Bearded Devil](upstream/docs/gamemaster_rules/monsters/bearded_devil.md) · bearded_devil
+- EN [Behir](upstream/docs/gamemaster_rules/monsters/behir.md) · behir
+- EN [Berserker](upstream/docs/gamemaster_rules/monsters/berserker.md) · berserker
+- EN [Black Bear](upstream/docs/gamemaster_rules/monsters/black_bear.md) · black_bear
+- EN [Black Dragon Wyrmling](upstream/docs/gamemaster_rules/monsters/black_dragon_wyrmling.md) · black_dragon_wyrmling
+- EN [Black Pudding](upstream/docs/gamemaster_rules/monsters/black_pudding.md) · black_pudding
+- EN [Blink Dog](upstream/docs/gamemaster_rules/monsters/blink_dog.md) · blink_dog
+- EN [Blood Hawk](upstream/docs/gamemaster_rules/monsters/blood_hawk.md) · blood_hawk
+- EN [Blue Dragon Wyrmling](upstream/docs/gamemaster_rules/monsters/blue_dragon_wyrmling.md) · blue_dragon_wyrmling
+- EN [Boar](upstream/docs/gamemaster_rules/monsters/boar.md) · boar
+- EN [Bone Devil](upstream/docs/gamemaster_rules/monsters/bone_devil.md) · bone_devil
+- EN [Brass Dragon Wyrmling](upstream/docs/gamemaster_rules/monsters/brass_dragon_wyrmling.md) · brass_dragon_wyrmling
+- EN [Bronze Dragon Wyrmling](upstream/docs/gamemaster_rules/monsters/bronze_dragon_wyrmling.md) · bronze_dragon_wyrmling
+- EN [Brown Bear](upstream/docs/gamemaster_rules/monsters/brown_bear.md) · brown_bear
+- EN [Bugbear](upstream/docs/gamemaster_rules/monsters/bugbear.md) · bugbear
+- EN [Bulette](upstream/docs/gamemaster_rules/monsters/bulette.md) · bulette
+- EN [Camel](upstream/docs/gamemaster_rules/monsters/camel.md) · camel
+- EN [Cat](upstream/docs/gamemaster_rules/monsters/cat.md) · cat
+- EN [Centaur](upstream/docs/gamemaster_rules/monsters/centaur.md) · centaur
+- EN [Chain Devil](upstream/docs/gamemaster_rules/monsters/chain_devil.md) · chain_devil
+- EN [Chimera](upstream/docs/gamemaster_rules/monsters/chimera.md) · chimera
+- EN [Chuul](upstream/docs/gamemaster_rules/monsters/chuul.md) · chuul
+- EN [Clay Golem](upstream/docs/gamemaster_rules/monsters/clay_golem.md) · clay_golem
+- EN [Cloaker](upstream/docs/gamemaster_rules/monsters/cloaker.md) · cloaker
+- EN [Cloud Giant](upstream/docs/gamemaster_rules/monsters/cloud_giant.md) · cloud_giant
+- EN [Cockatrice](upstream/docs/gamemaster_rules/monsters/cockatrice.md) · cockatrice
+- EN [Commoner](upstream/docs/gamemaster_rules/monsters/commoner.md) · commoner
+- EN [Constrictor Snake](upstream/docs/gamemaster_rules/monsters/constrictor_snake.md) · constrictor_snake
+- EN [Copper Dragon Wyrmling](upstream/docs/gamemaster_rules/monsters/copper_dragon_wyrmling.md) · copper_dragon_wyrmling
+- EN [Couatl](upstream/docs/gamemaster_rules/monsters/couatl.md) · couatl
+- EN [Crab](upstream/docs/gamemaster_rules/monsters/crab.md) · crab
+- EN [Crocodile](upstream/docs/gamemaster_rules/monsters/crocodile.md) · crocodile
+- EN [Cult Fanatic](upstream/docs/gamemaster_rules/monsters/cult_fanatic.md) · cult_fanatic
+- EN [Cultist](upstream/docs/gamemaster_rules/monsters/cultist.md) · cultist
+- EN [Darkmantle](upstream/docs/gamemaster_rules/monsters/darkmantle.md) · darkmantle
+- EN [Death Dog](upstream/docs/gamemaster_rules/monsters/death_dog.md) · death_dog
+- EN [Deer](upstream/docs/gamemaster_rules/monsters/deer.md) · deer
+- EN [Deva](upstream/docs/gamemaster_rules/monsters/deva.md) · deva
+- EN [Dire Wolf](upstream/docs/gamemaster_rules/monsters/dire_wolf.md) · dire_wolf
+- EN [Djinni](upstream/docs/gamemaster_rules/monsters/djinni.md) · djinni
+- EN [Doppelganger](upstream/docs/gamemaster_rules/monsters/doppelganger.md) · doppelganger
+- EN [Draft Horse](upstream/docs/gamemaster_rules/monsters/draft_horse.md) · draft_horse
+- EN [Dragon Turtle](upstream/docs/gamemaster_rules/monsters/dragon_turtle.md) · dragon_turtle
+- EN [Dretch](upstream/docs/gamemaster_rules/monsters/dretch.md) · dretch
+- EN [Drider](upstream/docs/gamemaster_rules/monsters/drider.md) · drider
+- EN [Druid](upstream/docs/gamemaster_rules/monsters/druid.md) · druid
+- EN [Dryad](upstream/docs/gamemaster_rules/monsters/dryad.md) · dryad
+- EN [Duergar](upstream/docs/gamemaster_rules/monsters/duergar.md) · duergar
+- EN [Dust Mephit](upstream/docs/gamemaster_rules/monsters/dust_mephit.md) · dust_mephit
+- EN [Eagle](upstream/docs/gamemaster_rules/monsters/eagle.md) · eagle
+- EN [Earth Elemental](upstream/docs/gamemaster_rules/monsters/earth_elemental.md) · earth_elemental
+- EN [Efreeti](upstream/docs/gamemaster_rules/monsters/efreeti.md) · efreeti
+- EN [Elephant](upstream/docs/gamemaster_rules/monsters/elephant.md) · elephant
+- EN [Elf, Drow](upstream/docs/gamemaster_rules/monsters/elf_drow.md) · elf_drow
+- EN [Elk](upstream/docs/gamemaster_rules/monsters/elk.md) · elk
+- EN [Erinyes](upstream/docs/gamemaster_rules/monsters/erinyes.md) · erinyes
+- EN [Ettercap](upstream/docs/gamemaster_rules/monsters/ettercap.md) · ettercap
+- EN [Ettin](upstream/docs/gamemaster_rules/monsters/ettin.md) · ettin
+- EN [Fire Elemental](upstream/docs/gamemaster_rules/monsters/fire_elemental.md) · fire_elemental
+- EN [Fire Giant](upstream/docs/gamemaster_rules/monsters/fire_giant.md) · fire_giant
+- EN [Flesh Golem](upstream/docs/gamemaster_rules/monsters/flesh_golem.md) · flesh_golem
+- EN [Flying Snake](upstream/docs/gamemaster_rules/monsters/flying_snake.md) · flying_snake
+- EN [Flying Sword](upstream/docs/gamemaster_rules/monsters/flying_sword.md) · flying_sword
+- EN [Frog](upstream/docs/gamemaster_rules/monsters/frog.md) · frog
+- EN [Frost Giant](upstream/docs/gamemaster_rules/monsters/frost_giant.md) · frost_giant
+- EN [Gargoyle](upstream/docs/gamemaster_rules/monsters/gargoyle.md) · gargoyle
+- EN [Gelatinous Cube](upstream/docs/gamemaster_rules/monsters/gelatinous_cube.md) · gelatinous_cube
+- EN [Ghast](upstream/docs/gamemaster_rules/monsters/ghast.md) · ghast
+- EN [Ghost](upstream/docs/gamemaster_rules/monsters/ghost.md) · ghost
+- EN [Ghoul](upstream/docs/gamemaster_rules/monsters/ghoul.md) · ghoul
+- EN [Giant Ape](upstream/docs/gamemaster_rules/monsters/giant_ape.md) · giant_ape
+- EN [Giant Badger](upstream/docs/gamemaster_rules/monsters/giant_badger.md) · giant_badger
+- EN [Giant Bat](upstream/docs/gamemaster_rules/monsters/giant_bat.md) · giant_bat
+- EN [Giant Boar](upstream/docs/gamemaster_rules/monsters/giant_boar.md) · giant_boar
+- EN [Giant Centipede](upstream/docs/gamemaster_rules/monsters/giant_centipede.md) · giant_centipede
+- EN [Giant Constrictor Snake](upstream/docs/gamemaster_rules/monsters/giant_constrictor_snake.md) · giant_constrictor_snake
+- EN [Giant Crab](upstream/docs/gamemaster_rules/monsters/giant_crab.md) · giant_crab
+- EN [Giant Crocodile](upstream/docs/gamemaster_rules/monsters/giant_crocodile.md) · giant_crocodile
+- EN [Giant Eagle](upstream/docs/gamemaster_rules/monsters/giant_eagle.md) · giant_eagle
+- EN [Giant Elk](upstream/docs/gamemaster_rules/monsters/giant_elk.md) · giant_elk
+- EN [Giant Fire Beetle](upstream/docs/gamemaster_rules/monsters/giant_fire_beetle.md) · giant_fire_beetle
+- EN [Giant Frog](upstream/docs/gamemaster_rules/monsters/giant_frog.md) · giant_frog
+- EN [Giant Goat](upstream/docs/gamemaster_rules/monsters/giant_goat.md) · giant_goat
+- EN [Giant Hyena](upstream/docs/gamemaster_rules/monsters/giant_hyena.md) · giant_hyena
+- EN [Giant Lizard](upstream/docs/gamemaster_rules/monsters/giant_lizard.md) · giant_lizard
+- EN [Giant Octopus](upstream/docs/gamemaster_rules/monsters/giant_octopus.md) · giant_octopus
+
+## Мастер и сборные бестиарии
+
+- RU [Болезни](upstream/docs/gamemaster_rules/diseases.md) · diseases
+- RU [Легендарные существа](upstream/docs/gamemaster_rules/legendary_creatures.md) · legendary_creatures
+- RU [Безумие](upstream/docs/gamemaster_rules/madness.md) · madness
+- RU [Чудовища](upstream/docs/gamemaster_rules/monsters.md) · monsters
+- RU [Чудовища (А)](upstream/docs/gamemaster_rules/monstersa-z.md) · monstersa-z
+- RU [Персонажи Мастера](upstream/docs/gamemaster_rules/nonplayer_characters.md) · nonplayer_characters
+- RU [Объекты](upstream/docs/gamemaster_rules/objects.md) · objects
+- RU [Яды](upstream/docs/gamemaster_rules/poisons.md) · poisons
+- RU [Различные Существа](upstream/docs/gamemaster_rules/srd-bestiary-misc-creatures.md) · srd-bestiary-misc-creatures
+- RU [Ловушки](upstream/docs/gamemaster_rules/traps.md) · traps
+
+## Магия и списки заклинаний
+
+- RU [**Сотворение заклинания**](upstream/docs/spellcasting/casting_a_spell.md) · casting_a_spell
+- EN [Spellcasting](upstream/docs/spellcasting/index.md) · index
+- EN [Spell Indexes](upstream/docs/spellcasting/spell_indexes/index.md) · index
+- EN [Spell Lists](upstream/docs/spellcasting/spell_lists/index.md) · index
+- RU [**Что такое заклинание?**](upstream/docs/spellcasting/what_is_a_spell.md) · what_is_a_spell
+
+## Правила и характеристики
+
+- RU [Проверка Характеристик](upstream/docs/rules/abilities/ability_checks.md) · ability_checks
+- RU [Использование характеристик](upstream/docs/rules/abilities/ability_scores.md) · ability_scores
+- RU [Харизма](upstream/docs/rules/abilities/charisma.md) · charisma
+- RU [Телосложение](upstream/docs/rules/abilities/constitution.md) · constitution
+- RU [Ловкость](upstream/docs/rules/abilities/dexterity.md) · dexterity
+- RU [Интеллект](upstream/docs/rules/abilities/intelligence.md) · intelligence
+- RU [Спасброски](upstream/docs/rules/abilities/saving_throws.md) · saving_throws
+- RU [Сила](upstream/docs/rules/abilities/strength.md) · strength
+- RU [Мудрость](upstream/docs/rules/abilities/wisdom.md) · wisdom
+- RU [Преимущество и помеха](upstream/docs/rules/advantage_and_disadvantage.md) · advantage_and_disadvantage
+- RU [Состояния](upstream/docs/rules/conditions.md) · conditions
+- RU [Расходы](upstream/docs/rules/expenses.md) · expenses
+- RU [Черты](upstream/docs/rules/feats.md) · feats
+- RU [Вдохновение](upstream/docs/rules/inspiration.md) · inspiration
+- RU [**Дополнительная настройка**](upstream/docs/rules/multiclassing.md) · multiclassing
+- RU [Бонус владения](upstream/docs/rules/proficiency_bonus.md) · proficiency_bonus
+
+## Бой
+
+- RU [Действия в бою](upstream/docs/combat/actions_in_combat.md) · actions_in_combat
+- RU [Укрытие](upstream/docs/combat/cover.md) · cover
+- RU [Урон и лечение](upstream/docs/combat/damage_and_healing.md) · damage_and_healing
+- RU [Совершение атаки](upstream/docs/combat/making_an_attack.md) · making_an_attack
+- RU [Сражение верхом](upstream/docs/combat/mounted_combat.md) · mounted_combat
+- RU [Перемещения и позиция](upstream/docs/combat/movement_and_position.md) · movement_and_position
+- RU [Порядок Сражения](upstream/docs/combat/order_of_combat.md) · order_of_combat
+- RU [Сражение под водой](upstream/docs/combat/underwater_combat.md) · underwater_combat
+
+## Персонажи и классовые способности
+
+- RU [**Персонализация**](upstream/docs/character/alignment.md) · alignment
+- RU [Предыстории](upstream/docs/character/backgrounds.md) · backgrounds
+- RU [Варвар](upstream/docs/character/classes/barbarian.md) · barbarian
+- RU [Бард](upstream/docs/character/classes/bard.md) · bard
+- RU [Клерик](upstream/docs/character/classes/cleric.md) · cleric
+- RU [Друид](upstream/docs/character/classes/druid.md) · druid
+- RU [Воин](upstream/docs/character/classes/fighter.md) · fighter
+- RU [Монах](upstream/docs/character/classes/monk.md) · monk
+- RU [Паладин](upstream/docs/character/classes/paladin.md) · paladin
+- RU [Следопыт](upstream/docs/character/classes/ranger.md) · ranger
+- RU [Плут](upstream/docs/character/classes/rogue.md) · rogue
+- RU [Чародей](upstream/docs/character/classes/sorcerer.md) · sorcerer
+- RU [Колдун](upstream/docs/character/classes/warlock.md) · warlock
+- RU [Волшебник](upstream/docs/character/classes/wizard.md) · wizard
+- RU [Фэнтезийно-исторические пантеоны](upstream/docs/character/fantasy-historical_pantheons.md) · fantasy-historical_pantheons
+- RU [**Языки**](upstream/docs/character/languages.md) · languages
+- RU [Драконорожденный](upstream/docs/character/races/dragonborn.md) · dragonborn
+- RU [Дварф](upstream/docs/character/races/dwarf.md) · dwarf
+- RU [Эльф](upstream/docs/character/races/elf.md) · elf
+- RU [Гном](upstream/docs/character/races/gnome.md) · gnome
+- RU [Полуэльф](upstream/docs/character/races/half-elf.md) · half-elf
+- RU [Полуорк](upstream/docs/character/races/half-orc.md) · half-orc
+- RU [Халфлинг](upstream/docs/character/races/halfling.md) · halfling
+- RU [Человек](upstream/docs/character/races/human.md) · human
+- RU [Расы](upstream/docs/character/races/index.md) · index
+- RU [Тифлинг](upstream/docs/character/races/tiefling.md) · tiefling
+
+## Приключения и снаряжение
+
+- RU [Между Приключениями](upstream/docs/adventuring/between_adventures.md) · between_adventures
+- RU [Снаряжение](upstream/docs/adventuring/equipment/adventuring_gear.md) · adventuring_gear
+- RU [Доспехи](upstream/docs/adventuring/equipment/armor.md) · armor
+- RU [Монеты](upstream/docs/adventuring/equipment/coins.md) · coins
+- RU [Наборы снаряжения](upstream/docs/adventuring/equipment/equipment_packs.md) · equipment_packs
+- RU [Верховые животные и транспортные средства](upstream/docs/adventuring/equipment/mounts_and_vehicles.md) · mounts_and_vehicles
+- RU [Продажа Сокровищ](upstream/docs/adventuring/equipment/selling_treasure.md) · selling_treasure
+- RU [Инструменты](upstream/docs/adventuring/equipment/tools.md) · tools
+- RU [Товары](upstream/docs/adventuring/equipment/trade_goods.md) · trade_goods
+- RU [Оружие](upstream/docs/adventuring/equipment/weapons.md) · weapons
+- RU [Перемещение](upstream/docs/adventuring/movement.md) · movement
+- RU [Планы существования](upstream/docs/adventuring/planes_of_existence.md) · planes_of_existence
+- RU [Отдых](upstream/docs/adventuring/resting.md) · resting
+- RU [Окружающая среда](upstream/docs/adventuring/the_environmen.md) · the_environmen
+- RU [Время](upstream/docs/adventuring/time.md) · time
