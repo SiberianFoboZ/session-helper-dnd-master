@@ -71,7 +71,7 @@ stateDiagram-v2
 Ключевые индексы и ограничение параллельного старта для одного владельца
 
 ```sql
-CREATE UNIQUE INDEX one_active_session ON game_session (status)
+CREATE UNIQUE INDEX one_active_per_owner ON game_session (owner_id)
     WHERE status = 'ACTIVE';
 CREATE INDEX games_by_campaign ON game_session (campaign_id, status, planned_at);
 CREATE INDEX finished_games ON game_session (finished_at DESC, id DESC)
