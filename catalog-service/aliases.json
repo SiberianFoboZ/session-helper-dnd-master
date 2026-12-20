@@ -1,0 +1,12 @@
+{
+  "spellcasting/spells/fireball.md": ["Огненный шар"],
+  "spellcasting/spells/magic_missile.md": ["Волшебная стрела"],
+  "spellcasting/spells/shield.md": ["Щит"],
+  "spellcasting/spells/cure_wounds.md": ["Лечение ран"],
+  "gamemaster_rules/magic_items/wand_of_fireballs.md": ["Жезл огненных шаров"],
+  "gamemaster_rules/magic_items/ring_of_protection.md": ["Кольцо защиты"],
+  "gamemaster_rules/monsters/aboleth.md": ["Аболет"],
+  "combat/cover.md": ["Cover"],
+  "rules/abilities/saving_throws.md": ["Saving throws"],
+  "rules/conditions.md": ["Conditions"]
+}
