@@ -7,7 +7,8 @@ import static org.springframework.http.HttpStatus.*;
 
 class Game {
     record Item(UUID id, String text) {}
-    record Marker(Double x,Double y,String label,String note,UUID objectId) {}
+    record Marker(Double x,Double y,String label,String note,UUID objectId,String color) {}
+    private static final Set<String> MARKER_COLORS=Set.of("red","green","blue","purple","orange");
     record Picture(UUID imageId,String title,List<Marker> markers) {}
     record Enemy(String name,Integer count,Integer ac,Integer hp,Integer bonus,String source) {
         void validate() {
@@ -85,6 +86,8 @@ class Game {
                         if(m==null || m.x==null || m.y==null || !(m.x>=0 && m.x<=1 && m.y>=0 && m.y<=1))
                             throw invalid("Маркер вне карты");
                         required(m.label,120);
+                        if(m.color!=null && !MARKER_COLORS.contains(m.color))
+                            throw invalid("Неизвестный цвет маркера");
                         optional(m.note,2000);
                     }
                 }

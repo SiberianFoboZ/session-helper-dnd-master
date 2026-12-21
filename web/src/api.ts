@@ -1,6 +1,7 @@
 export type Campaign = {id:string,name:string}
 export type Session = {id:string,campaignId:string,title:string,status:'DRAFT'|'ACTIVE'|'FINISHED',version:number,summary:string,updatedAt:string}
-export type Marker={x:number,y:number,label:string,note:string,objectId?:string|null}
+export type MarkerColor='red'|'green'|'blue'|'purple'|'orange'
+export type Marker={x:number,y:number,label:string,note:string,objectId?:string|null,color?:MarkerColor|null}
 export type Picture={imageId:string,title:string,markers:Marker[]}
 export type Enemy={name:string,count:number,ac:number,hp:number,bonus:number,source:string}
 export type Page = {enemies?:Enemy[],secret?:string,pictures?:Picture[],id:string,title:string,text:string,items:{id:string,text:string}[],links:string[],pins:string[]}

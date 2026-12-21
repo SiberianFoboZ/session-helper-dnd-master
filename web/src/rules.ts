@@ -1,10 +1,23 @@
-import type { InjectionKey } from 'vue'
+import { nextTick, type InjectionKey } from 'vue'
 import type {CardRef} from './cards'
 
 export type RuleRef = {id:string,locale:string,revision:number}
 export type RuleRow = RuleRef & {title:string,kind:string,section:string,snippet?:string}
 export type Rule = RuleRow & {translation?:string,body:string,aliases:string[],path:string,commit:string,meta:Record<string,string>}
 export type Insert = (text:string)=>boolean
+export function insertAtSelection(field:HTMLTextAreaElement,update:(text:string)=>void):Insert {
+  const {selectionStart:start,selectionEnd:end}=field
+  return link=>{
+    const text=field.value.slice(0,start)+link+field.value.slice(end)
+    if(text.length>field.maxLength)return false
+    update(text)
+    nextTick(()=>{
+      field.focus()
+      field.setSelectionRange(start+link.length,start+link.length)
+    })
+    return true
+  }
+}
 export const browserKey:InjectionKey<(rule?:RuleRef,insert?:Insert,viewOnly?:boolean)=>void> = Symbol('rules')
 
 export async function readReference<T>(session:string,ref:RuleRef|CardRef) {

@@ -10,7 +10,7 @@ import Recap from './Recap.vue'
 import QuickPanel from './QuickPanel.vue'
 import Mentions from './Mentions.vue'
 import RuleText from './RuleText.vue'
-import { reference,type RuleRow,browserKey } from './rules'
+import { reference,type RuleRow,browserKey,insertAtSelection } from './rules'
 import { libraryKey,snapshotKey,type Card } from './cards'
 const library=inject(libraryKey)!
 import { Bold, Italic, Heading, List, Quote, ImagePlus, Lock, ArrowDown, ArrowUp, Check, ChevronLeft, ChevronRight, CornerUpLeft, Flag, Play, Plus, Send, Trash2, X, Copy, ArrowUpRight } from 'lucide-vue-next'
@@ -389,18 +389,10 @@ function applyTemplate(){
 function insertRule(personal=false,campaign=false) {
   const field=draft.value?editor.value:composer.value
   if(!field) return
-  const {selectionStart:start,selectionEnd:end}=field
-  const insert=(link:string)=>{
-    const text=field.value.slice(0,start)+link+field.value.slice(end)
-    if(text.length>field.maxLength) return false
+  const insert=insertAtSelection(field,text=>{
     if(draft.value) page.value.text=text
     else note.value=text
-    nextTick(()=>{
-      field.focus()
-      field.setSelectionRange(start+link.length,start+link.length)
-    })
-    return true
-  }
+  })
   if(campaign) world({insert})
   else if(personal) library({insert})
   else openRules(undefined,insert)
