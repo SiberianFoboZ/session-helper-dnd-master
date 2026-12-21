@@ -2,6 +2,8 @@
 
 **За ширмой · базовая реализация.** Журнал с отдельными кампаниями для каждого мастера. Создайте кампанию и сессию, подготовьте страницы и пункты плана, начните игру. Во время игры переходите между сценами, отмечайте прогресс и записывайте решения группы. После завершения журнал доступен в истории.
 
+**Лицензия и права.** Код — [BUSL 1.1](LICENSE): пользоваться можно, менять — нельзя до 21.12.2029. Правила SRD 5.1 — под CC BY 4.0 и OGL 1.0a, права Wizards of the Coast. Подробности — в разделе [«Лицензия и правовая информация»](#лицензия-и-правовая-информация).
+
 ## Запуск
 
 **Первый запуск с нуля** — [Windows и PowerShell](docs/first-start.md#windows) · [Linux и Bash](docs/first-start.md#linux). Инструкция включает установку Docker и Git, запуск без Ollama для экономии ресурсов, проверку журнала и решение частых проблем.
@@ -159,6 +161,45 @@ docker compose -p session-helper-test -f compose.yaml -f compose.mailpit.yaml st
 [Открыть локальные правила](rules/srd-5.1/README.md) · [Указатель 768 документов](rules/srd-5.1/INDEX.md) · [Ссылки и отдельная задача перевода RU-01](docs/srd.md)
 
 Мастер может свериться с [укрытием](rules/srd-5.1/upstream/docs/combat/cover.md), [состояниями](rules/srd-5.1/upstream/docs/rules/conditions.md) и [спасбросками](rules/srd-5.1/upstream/docs/rules/abilities/saving_throws.md). В исходном наборе есть материалы на русском и английском языках.
+
+## Лицензия и правовая информация
+
+### Программное обеспечение
+
+Код этого репозитория распространяется по **Business Source License 1.1** — полный текст в файле [LICENSE](LICENSE). Это лицензия на исходный код, а не открытая лицензия: файлы доступны, но условия ограничивают использование.
+
+| Можно | Нельзя до 21.12.2029 |
+| --- | --- |
+| Запускать журнал для своих игр и любых личных некоммерческих задач | Вносить изменения и использовать изменённую версию в рабочем режиме |
+| Изучать, копировать и распространять исходный код в исходном виде | Отдавать журнал третьим лицам как сервис или встраивать в свой продукт |
+
+Параметры лицензии:
+
+- **Licensor:** SiberianFoboZ.
+- **Licensed Work:** Session Helper · D&D 5e («За ширмой») — сервисы Session, Catalog, History и клиент Vue.
+- **Change Date:** 21.12.2029. После этой даты лицензия автоматически превращается в Apache License 2.0: ограничения снимаются, код можно менять и распространять на условиях Apache 2.0.
+- **Change License:** Apache License, Version 2.0.
+- **Additional Use Grant:** рабочее использование разрешено только в неизменённом виде и только для личных некоммерческих целей.
+
+Лицензия BUSL действует только на код. Материалы правил подчиняются условиям ниже и под BUSL не распространяются.
+
+### Правила SRD 5.1 и права Wizards of the Coast
+
+В репозитории лежит локальный снимок SRD 5.1 и его русского перевода. Это чужие материалы с отдельными условиями — распространять их только на условиях BUSL нельзя.
+
+**Указание по SRD 5.1 (Creative Commons Attribution 4.0).** При использовании текста SRD 5.1 сохраняйте это указание дословно:
+
+> This work includes material taken from the System Reference Document 5.1 ("SRD 5.1") by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+Требования CC BY 4.0: указать источник, лицензию и ссылку, а изменения — отметить. Этот раздел и [rules/srd-5.1/README.md](rules/srd-5.1/README.md) выполняют требование об указании авторства.
+
+**Перевод.** Снимок русского перевода — palikhov/srd-dnd-5e-ru, коммит `07425b6e88e41e8b72868b87fccbd42c5bb2711d`, сообщество «Киборги и Чародеи», организатор Антон Палихов. Условия перевода — CC BY-SA 4.0: [текст лицензии](https://creativecommons.org/licenses/by-sa/4.0/). Для своих изменений указывайте авторов, дату, исходник и условия распространения. Первые девять переведённых заклинаний — [rules/srd-5.1/ru/README.md](rules/srd-5.1/ru/README.md).
+
+**Open Gaming License 1.0a.** В снимке сохранены тексты SRD 5.0 под OGL: Copyright Notice, список Product Identity и полный текст лицензии — [upstream/srd-md/legal.md](rules/srd-5.1/upstream/srd-md/legal.md), [upstream/OGL.md](rules/srd-5.1/upstream/OGL.md), [upstream/LICENSE.md](rules/srd-5.1/upstream/LICENSE.md). OGL требует включать копию лицензии при каждом распространении (п. 10), указывать, какие части являются Open Game Content (п. 8), и не использовать Product Identity как указание совместимости (п. 7).
+
+**Товарные знаки.** Dungeon & Dragons, D&D, d20 System, Wizards of the Coast и логотип дракона — товарные знаки Wizards of the Coast LLC. Этот проект не связан с Wizards of the Coast, не одобрен и не спонсирован ею; применение не создаёт впечатления одобрения, а заявлять совместимость с D&D нельзя. «За ширмой» и Session Helper — названия этого проекта.
+
+**Что сохранять при распространении.** Копию [LICENSE](LICENSE), этот раздел README и файлы уведомлений в `rules/srd-5.1`: [LICENSE.md](rules/srd-5.1/upstream/LICENSE.md), [OGL.md](rules/srd-5.1/upstream/OGL.md) и [legal.md](rules/srd-5.1/upstream/srd-md/legal.md).
 
 ## Как читать задание
 
